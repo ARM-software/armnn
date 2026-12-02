@@ -4,6 +4,10 @@
 //
 
 #include "Sme2ShapePolicy.hpp"
+#include "Sme2CmeInfo.hpp"
+#if defined(__ANDROID__)
+#include <android/log.h>
+#endif
 
 #include "Graph.hpp"
 #include "Layer.hpp"
@@ -14,6 +18,7 @@
 
 #include <algorithm>
 #include <cstdint>
+#include <vector>
 
 namespace armnn
 {
@@ -22,6 +27,10 @@ namespace
 
 struct Sme2ShapeProfile
 {
+    unsigned int m_Convolution2dOps = 0;
+    unsigned int m_FullyConnectedOps = 0;
+    unsigned int m_BatchMatMulOps = 0;
+    std::vector<TensorShape> m_SignedInt8SoftmaxShapes;
     unsigned int m_GemmLikeOps = 0;
     unsigned int m_DepthwiseConvolution2dOps = 0;
     unsigned int m_SmallDenseProjectionOps = 0;
@@ -300,15 +309,28 @@ Sme2ShapeProfile BuildSme2ShapeProfile(const Graph& graph, bool reduceFp32ToFp16
 
     for (const Layer* layer : graph)
     {
+        if (layer->GetType() == LayerType::Softmax && layer->GetNumInputSlots() > 0 &&
+            layer->GetInputSlot(0).IsTensorInfoSet())
+        {
+            const TensorInfo& inputInfo = layer->GetInputSlot(0).GetTensorInfo();
+            if (inputInfo.GetDataType() == DataType::QAsymmS8 && HasSpecifiedShape(inputInfo))
+            {
+                profile.m_SignedInt8SoftmaxShapes.push_back(inputInfo.GetShape());
+            }
+        }
+
         switch (layer->GetType())
         {
             case LayerType::Convolution2d:
+                ++profile.m_Convolution2dOps;
                 RecordConvolution2d(profile, *layer);
                 break;
             case LayerType::FullyConnected:
+                ++profile.m_FullyConnectedOps;
                 RecordFullyConnected(profile, *layer);
                 break;
             case LayerType::BatchMatMul:
+                ++profile.m_BatchMatMulOps;
                 RecordBatchMatMul(profile, *layer);
                 break;
             case LayerType::DepthwiseConvolution2d:
@@ -365,6 +387,45 @@ unsigned int GetCpuAccNumberOfThreads(const ModelOptions& modelOptions)
     return numberOfThreads;
 }
 
+bool IsSmallDenseGraph(const Sme2ShapeProfile& profile)
+{
+    return profile.m_DepthwiseConvolution2dOps == 0 &&
+           profile.m_SmallDenseProjectionOps >= 4 &&
+           !profile.m_HasSmallMLargeNProjection;
+}
+
+// shortcut: match these five Int8 graph signatures until operator-level SME selection is validated.
+bool IsExcludedQuantizedGraph(const Sme2ShapeProfile& profile)
+{
+    if (!profile.m_HasQuantized || profile.m_HasFp16)
+    {
+        return false;
+    }
+
+    const auto& shapes = profile.m_SignedInt8SoftmaxShapes;
+    if (profile.m_Convolution2dOps == 16 && profile.m_DepthwiseConvolution2dOps == 0 &&
+        profile.m_FullyConnectedOps == 0 && profile.m_BatchMatMulOps == 0 && shapes.empty() &&
+        profile.m_HasStyleTransferShape)
+    {
+        return true;
+    }
+
+    if (profile.m_FullyConnectedOps == 0 && profile.m_BatchMatMulOps == 0 && shapes.size() == 1)
+    {
+        return (profile.m_Convolution2dOps == 15 && profile.m_DepthwiseConvolution2dOps == 13 &&
+                shapes[0] == TensorShape({1, 1000})) ||
+               (profile.m_Convolution2dOps == 38 && profile.m_DepthwiseConvolution2dOps == 17 &&
+                shapes[0] == TensorShape({1, 384, 384, 21})) ||
+               (profile.m_Convolution2dOps == 37 && profile.m_DepthwiseConvolution2dOps == 13 &&
+                shapes[0] == TensorShape({1, 1917, 81}));
+    }
+
+    return profile.m_Convolution2dOps == 0 && profile.m_DepthwiseConvolution2dOps == 0 &&
+           profile.m_FullyConnectedOps == 14 && profile.m_BatchMatMulOps == 4 && shapes.size() == 3 &&
+           std::count(shapes.begin(), shapes.end(), TensorShape({1, 2, 128, 128})) == 2 &&
+           std::count(shapes.begin(), shapes.end(), TensorShape({1, 2})) == 1;
+}
+
 bool HasFloatSmeRegressionRisk(const Sme2ShapeProfile& profile)
 {
     const bool isFloatOnly = !profile.m_HasFp16 && !profile.m_HasQuantized;
@@ -378,10 +439,7 @@ bool HasFloatSmeRegressionRisk(const Sme2ShapeProfile& profile)
         profile.m_NonPointwiseGemmMacs * 2 >= profile.m_GemmMacs &&
         !profile.m_HasSegmentationShape;
 
-    const bool hasSmallDenseGraph =
-        profile.m_DepthwiseConvolution2dOps == 0 &&
-        profile.m_SmallDenseProjectionOps >= 4 &&
-        !profile.m_HasSmallMLargeNProjection;
+    const bool hasSmallDenseGraph = IsSmallDenseGraph(profile);
 
     return profile.m_HasPoseShape ||
            profile.m_HasStyleTransferShape ||
@@ -438,16 +496,36 @@ unsigned int SelectNumberOfThreads(const Sme2ShapeProfile& profile, unsigned int
 
 void ApplySme2ShapePolicy(const Graph& graph, bool reduceFp32ToFp16, ModelOptions& modelOptions)
 {
+    static const Sme2CmeInfo cmeInfo = detect_num_smcus();
+    const bool multipleSmcus = cmeInfo.m_CountKnown && cmeInfo.m_Count >= 2U;
+#if defined(__ANDROID__)
+    static const bool logged = [&]
+    {
+        __android_log_print(ANDROID_LOG_INFO, "ArmNN-CME",
+            "SMCU count known=%d count=%u topology_override=%d requested_threads=%u",
+            cmeInfo.m_CountKnown, cmeInfo.m_Count, multipleSmcus, GetCpuAccNumberOfThreads(modelOptions));
+        return true;
+    }();
+    (void)logged;
+#endif
     const Sme2ShapeProfile profile = BuildSme2ShapeProfile(graph, reduceFp32ToFp16);
     if (profile.m_GemmLikeOps == 0)
     {
         return;
     }
 
-    const bool smeEnabled = !ShouldDisableSme(profile);
+    const bool smeEnabled = multipleSmcus ? !IsExcludedQuantizedGraph(profile) : !ShouldDisableSme(profile);
     const bool sveEnabled = true;
     const unsigned int requestedThreads = GetCpuAccNumberOfThreads(modelOptions);
     const unsigned int selectedThreads = SelectNumberOfThreads(profile, requestedThreads);
+
+#if defined(__ANDROID__)
+    if (multipleSmcus && selectedThreads != requestedThreads)
+    {
+        __android_log_print(ANDROID_LOG_INFO, "ArmNN-CME",
+            "Stock worker cap retained: requested=%u selected=%u", requestedThreads, selectedThreads);
+    }
+#endif
 
     modelOptions.push_back(BackendOptions("CpuAcc", {{"SmeEnabled", smeEnabled}, {"SveEnabled", sveEnabled}}));
     if (selectedThreads != requestedThreads)

@@ -1,13 +1,13 @@
 var searchData=
 [
-  ['maxminintoboundedrelu_10231',['MaxMinIntoBoundedRelu',['../namespacearmnn_1_1optimizations.html#abc1cdfdd0c890de85bfd7eaac1292ffe',1,'armnn::optimizations']]],
-  ['memoryoptimizerstrategiesmapref_10232',['MemoryOptimizerStrategiesMapRef',['../namespacearmnn.html#abb25db39e8d7f30b3736701b65ce514b',1,'armnn']]],
-  ['memorysourceflags_10233',['MemorySourceFlags',['../namespacearmnn.html#a5b05f3b7208ec7cea3338e30057c0bac',1,'armnn']]],
-  ['mergerdescriptor_10234',['MergerDescriptor',['../namespacearmnn.html#a003d213dd28b0b8c0f26fbf268ccb975',1,'armnn']]],
-  ['mergerlayer_10235',['MergerLayer',['../_merger_layer_8hpp.html#a5fa0520c40f5ab12c1c6c2159deb774a',1,'MergerLayer.hpp']]],
-  ['mergerqueuedescriptor_10236',['MergerQueueDescriptor',['../namespacearmnn.html#a308ba160745ba35e1de8d698d0139eb4',1,'armnn']]],
-  ['modeloptions_10237',['ModelOptions',['../namespacearmnn.html#a5b6893cda5b69359a4244c06054da18f',1,'armnn']]],
-  ['modelptr_10238',['ModelPtr',['../classarmnn_tf_lite_parser_1_1_tf_lite_parser_impl.html#abfc86471394295357a23b3addd0b5b1c',1,'armnnTfLiteParser::TfLiteParserImpl::ModelPtr()'],['../namespacearmnn_onnx_parser.html#a503ae4f55dae1486e53978657083b35d',1,'armnnOnnxParser::ModelPtr()']]],
-  ['movepermuteup_10239',['MovePermuteUp',['../namespacearmnn_1_1optimizations.html#aafc70d5af99400ff5ea7991825658b2f',1,'armnn::optimizations']]],
-  ['movetransposeup_10240',['MoveTransposeUp',['../namespacearmnn_1_1optimizations.html#a5918588fa316cf4c23f1cf02c81ee706',1,'armnn::optimizations']]]
+  ['maxminintoboundedrelu_10252',['MaxMinIntoBoundedRelu',['../namespacearmnn_1_1optimizations.html#abc1cdfdd0c890de85bfd7eaac1292ffe',1,'armnn::optimizations']]],
+  ['memoryoptimizerstrategiesmapref_10253',['MemoryOptimizerStrategiesMapRef',['../namespacearmnn.html#abb25db39e8d7f30b3736701b65ce514b',1,'armnn']]],
+  ['memorysourceflags_10254',['MemorySourceFlags',['../namespacearmnn.html#a5b05f3b7208ec7cea3338e30057c0bac',1,'armnn']]],
+  ['mergerdescriptor_10255',['MergerDescriptor',['../namespacearmnn.html#a003d213dd28b0b8c0f26fbf268ccb975',1,'armnn']]],
+  ['mergerlayer_10256',['MergerLayer',['../_merger_layer_8hpp.html#a5fa0520c40f5ab12c1c6c2159deb774a',1,'MergerLayer.hpp']]],
+  ['mergerqueuedescriptor_10257',['MergerQueueDescriptor',['../namespacearmnn.html#a308ba160745ba35e1de8d698d0139eb4',1,'armnn']]],
+  ['modeloptions_10258',['ModelOptions',['../namespacearmnn.html#a5b6893cda5b69359a4244c06054da18f',1,'armnn']]],
+  ['modelptr_10259',['ModelPtr',['../classarmnn_tf_lite_parser_1_1_tf_lite_parser_impl.html#abfc86471394295357a23b3addd0b5b1c',1,'armnnTfLiteParser::TfLiteParserImpl::ModelPtr()'],['../namespacearmnn_onnx_parser.html#a503ae4f55dae1486e53978657083b35d',1,'armnnOnnxParser::ModelPtr()']]],
+  ['movepermuteup_10260',['MovePermuteUp',['../namespacearmnn_1_1optimizations.html#aafc70d5af99400ff5ea7991825658b2f',1,'armnn::optimizations']]],
+  ['movetransposeup_10261',['MoveTransposeUp',['../namespacearmnn_1_1optimizations.html#a5918588fa316cf4c23f1cf02c81ee706',1,'armnn::optimizations']]]
 ];

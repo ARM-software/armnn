@@ -1,0 +1,21 @@
+<map id="Rule" name="Rule">
+<area shape="rect" id="node1" title=" " alt="" coords="5,495,56,521"/>
+<area shape="rect" id="node2" href="$struct_tosa_assert_size.html" title=" " alt="" coords="166,5,285,32"/>
+<area shape="rect" id="node3" href="$struct_tosa_container_contains_three_types.html" title=" " alt="" coords="121,57,329,98"/>
+<area shape="rect" id="node4" href="$struct_tosa_container_contains_two_types.html" title=" " alt="" coords="127,122,323,163"/>
+<area shape="rect" id="node5" href="$struct_tosa_operator_attribute_of_any.html" title=" " alt="" coords="123,188,328,215"/>
+<area shape="rect" id="node6" href="$struct_tosa_tensor_num_dimensions_within_bounds.html" title=" " alt="" coords="104,239,347,281"/>
+<area shape="rect" id="node7" href="$struct_tosa_type_any_of.html" title=" " alt="" coords="165,305,286,332"/>
+<area shape="rect" id="node8" href="$structarmnn_1_1_bias_and_weights_types_compatible.html" title=" " alt="" coords="106,356,345,383"/>
+<area shape="rect" id="node9" href="$structarmnn_1_1_bias_and_weights_types_match.html" title=" " alt="" coords="123,407,327,433"/>
+<area shape="rect" id="node10" href="$structarmnn_1_1_quantization_parameters_are_equal.html" title=" " alt="" coords="125,458,326,499"/>
+<area shape="rect" id="node11" href="$structarmnn_1_1_shapes_are_broadcast_compatible.html" title=" " alt="" coords="110,524,341,551"/>
+<area shape="rect" id="node12" href="$structarmnn_1_1_shapes_are_same_rank.html" title=" " alt="" coords="145,575,306,601"/>
+<area shape="rect" id="node13" href="$structarmnn_1_1_shapes_are_same_total_size.html" title=" " alt="" coords="132,625,319,652"/>
+<area shape="rect" id="node14" href="$structarmnn_1_1_tensor_num_dimensions_are_correct.html" title=" " alt="" coords="105,676,346,703"/>
+<area shape="rect" id="node15" href="$structarmnn_1_1_tensor_num_dimensions_are_greater_or_equal_to.html" title=" " alt="" coords="104,727,347,769"/>
+<area shape="rect" id="node16" href="$structarmnn_1_1_type_any_of.html" title=" " alt="" coords="179,793,271,820"/>
+<area shape="rect" id="node17" href="$structarmnn_1_1_type_is.html" title=" " alt="" coords="194,844,257,871"/>
+<area shape="rect" id="node18" href="$structarmnn_1_1_type_not_per_axis_quantized.html" title=" " alt="" coords="130,895,321,921"/>
+<area shape="rect" id="node19" href="$structarmnn_1_1_types_are_equal.html" title=" " alt="" coords="167,945,284,972"/>
+</map>

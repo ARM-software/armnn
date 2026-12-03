@@ -1,4 +1,4 @@
 var searchData=
 [
-  ['visitlayerstopologically_10600',['VisitLayersTopologically',['../classarmnn_1_1_i_network.html#af32ea41e89c446958a5376291d19ef49',1,'armnn::INetwork']]]
+  ['visitlayerstopologically_10621',['VisitLayersTopologically',['../classarmnn_1_1_i_network.html#af32ea41e89c446958a5376291d19ef49',1,'armnn::INetwork']]]
 ];

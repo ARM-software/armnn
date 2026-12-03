@@ -1,0 +1,5 @@
+<map id="src/backends/tosaCommon/operatorMappings/BatchToSpaceOperator.hpp" name="src/backends/tosaCommon/operatorMappings/BatchToSpaceOperator.hpp">
+<area shape="rect" id="node1" title=" " alt="" coords="127,5,365,61"/>
+<area shape="rect" id="node2" href="$_batch_to_space_operator_8cpp.html" title=" " alt="" coords="5,109,244,165"/>
+<area shape="rect" id="node3" href="$_tosa_mappings_8cpp.html" title=" " alt="" coords="269,117,466,158"/>
+</map>

@@ -1,9 +1,9 @@
 var searchData=
 [
-  ['unidirectionalsequencelstmlayer_6300',['UnidirectionalSequenceLstmLayer',['../classarmnn_1_1_unidirectional_sequence_lstm_layer.html',1,'armnn']]],
-  ['unidirectionalsequencelstmqueuedescriptor_6301',['UnidirectionalSequenceLstmQueueDescriptor',['../structarmnn_1_1_unidirectional_sequence_lstm_queue_descriptor.html',1,'armnn']]],
-  ['unimplementedexception_6302',['UnimplementedException',['../classarmnn_1_1_unimplemented_exception.html',1,'armnn']]],
-  ['unmaplayer_6303',['UnmapLayer',['../classarmnn_1_1_unmap_layer.html',1,'armnn']]],
-  ['unmapqueuedescriptor_6304',['UnmapQueueDescriptor',['../structarmnn_1_1_unmap_queue_descriptor.html',1,'armnn']]],
-  ['unmapworkload_6305',['UnmapWorkload',['../classarmnn_1_1_unmap_workload.html',1,'armnn']]]
+  ['unidirectionalsequencelstmlayer_6313',['UnidirectionalSequenceLstmLayer',['../classarmnn_1_1_unidirectional_sequence_lstm_layer.html',1,'armnn']]],
+  ['unidirectionalsequencelstmqueuedescriptor_6314',['UnidirectionalSequenceLstmQueueDescriptor',['../structarmnn_1_1_unidirectional_sequence_lstm_queue_descriptor.html',1,'armnn']]],
+  ['unimplementedexception_6315',['UnimplementedException',['../classarmnn_1_1_unimplemented_exception.html',1,'armnn']]],
+  ['unmaplayer_6316',['UnmapLayer',['../classarmnn_1_1_unmap_layer.html',1,'armnn']]],
+  ['unmapqueuedescriptor_6317',['UnmapQueueDescriptor',['../structarmnn_1_1_unmap_queue_descriptor.html',1,'armnn']]],
+  ['unmapworkload_6318',['UnmapWorkload',['../classarmnn_1_1_unmap_workload.html',1,'armnn']]]
 ];

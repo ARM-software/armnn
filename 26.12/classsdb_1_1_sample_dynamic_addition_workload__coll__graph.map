@@ -1,0 +1,7 @@
+<map id="SampleDynamicAdditionWorkload" name="SampleDynamicAdditionWorkload">
+<area shape="rect" id="node1" title=" " alt="" coords="5,275,249,301"/>
+<area shape="rect" id="node2" href="$classarmnn_1_1_base_workload.html" title=" " alt="" coords="23,184,231,225"/>
+<area shape="rect" id="node3" href="$classarmnn_1_1_i_workload.html" title="Workload interface to enqueue a layer computation." alt="" coords="79,5,165,32"/>
+<area shape="rect" id="node4" href="$classarmnn_1_1_base_workload.html" title=" " alt="" coords="144,95,399,121"/>
+<area shape="rect" id="node5" href="$structarmnn_1_1_queue_descriptor.html" title=" " alt="" coords="206,5,337,32"/>
+</map>

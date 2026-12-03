@@ -1,5 +1,5 @@
 var searchData=
 [
-  ['activationfunction_10332',['ActivationFunction',['../namespacearmnn.html#a56297e0f7b215eea46c818cb7528d9ea',1,'armnn']]],
-  ['argminmaxfunction_10333',['ArgMinMaxFunction',['../namespacearmnn.html#ae7e8cbf71db6a490789ca6dcaa8deeae',1,'armnn']]]
+  ['activationfunction_10353',['ActivationFunction',['../namespacearmnn.html#a56297e0f7b215eea46c818cb7528d9ea',1,'armnn']]],
+  ['argminmaxfunction_10354',['ArgMinMaxFunction',['../namespacearmnn.html#ae7e8cbf71db6a490789ca6dcaa8deeae',1,'armnn']]]
 ];

@@ -1,0 +1,7 @@
+<map id="InputLayer" name="InputLayer">
+<area shape="rect" id="node1" title="A layer user&#45;provided data can be bound to (e.g. inputs, outputs)." alt="" coords="80,229,171,256"/>
+<area shape="rect" id="node5" title=" " alt="" coords="5,304,245,331"/>
+<area shape="rect" id="node2" href="$classarmnn_1_1_bindable_layer.html" title=" " alt="" coords="68,155,183,181"/>
+<area shape="rect" id="node3" href="$classarmnn_1_1_layer.html" title=" " alt="" coords="96,80,155,107"/>
+<area shape="rect" id="node4" href="$classarmnn_1_1_i_connectable_layer.html" title="Interface for a layer that is connectable to other layers via InputSlots and OutputSlots." alt="" coords="54,5,197,32"/>
+</map>

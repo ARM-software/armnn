@@ -9,9 +9,9 @@
 <g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(4 133)">
 <title>Graphical Class Hierarchy</title>
 <polygon fill="white" stroke="transparent" points="-4,4 -4,-133 336,-133 336,4 -4,4"/>
-<!-- Node1275 -->
+<!-- Node1276 -->
 <g id="node1" class="node">
-<title>Node1275</title>
+<title>Node1276</title>
 <g id="a_node1"><a xlink:title=" ">
 <polygon fill="white" stroke="#bfbfbf" points="0,-55 0,-74 63,-74 63,-55 0,-55"/>
 <text text-anchor="middle" x="31.5" y="-62" font-family="Helvetica,sans-Serif" font-size="10.00">true_type</text>
@@ -28,15 +28,15 @@
 </a>
 </g>
 </g>
-<!-- Node1275&#45;&gt;Node0 -->
+<!-- Node1276&#45;&gt;Node0 -->
 <g id="edge1" class="edge">
-<title>Node1275&#45;&gt;Node0</title>
+<title>Node1276&#45;&gt;Node0</title>
 <path fill="none" stroke="midnightblue" d="M64.73,-77.76C75.51,-81.89 87.66,-86.21 99,-89.5 110.21,-92.75 122.16,-95.74 133.95,-98.43"/>
 <polygon fill="midnightblue" stroke="midnightblue" points="65.87,-74.45 55.29,-74.07 63.32,-80.97 65.87,-74.45"/>
 </g>
-<!-- Node1277 -->
+<!-- Node1278 -->
 <g id="node3" class="node">
-<title>Node1277</title>
+<title>Node1278</title>
 <g id="a_node3"><a xlink:href="structarmnn_1_1_fold_pad_constraints_1_1_is_valid_pair_3_01_depthwise_convolution2d_layer_00_01_ab29f6ddde6982af57e107f1e84dc771.html" target="_top" xlink:title=" ">
 <polygon fill="white" stroke="black" points="99,-49.5 99,-79.5 332,-79.5 332,-49.5 99,-49.5"/>
 <text text-anchor="start" x="107" y="-67.5" font-family="Helvetica,sans-Serif" font-size="10.00">IsValidPair&lt; DepthwiseConvolution2d</text>
@@ -44,15 +44,15 @@
 </a>
 </g>
 </g>
-<!-- Node1275&#45;&gt;Node1277 -->
+<!-- Node1276&#45;&gt;Node1278 -->
 <g id="edge2" class="edge">
-<title>Node1275&#45;&gt;Node1277</title>
+<title>Node1276&#45;&gt;Node1278</title>
 <path fill="none" stroke="midnightblue" d="M73.59,-64.5C81.43,-64.5 89.98,-64.5 98.88,-64.5"/>
 <polygon fill="midnightblue" stroke="midnightblue" points="73.37,-61 63.37,-64.5 73.37,-68 73.37,-61"/>
 </g>
-<!-- Node1278 -->
+<!-- Node1279 -->
 <g id="node4" class="node">
-<title>Node1278</title>
+<title>Node1279</title>
 <g id="a_node4"><a xlink:href="structarmnn_1_1_fold_pad_constraints_1_1_is_valid_pair_3_01_pooling2d_layer_00_01_pooling2d_descriptor_01_4.html" target="_top" xlink:title=" ">
 <polygon fill="white" stroke="black" points="137.5,-0.5 137.5,-30.5 293.5,-30.5 293.5,-0.5 137.5,-0.5"/>
 <text text-anchor="start" x="145.5" y="-18.5" font-family="Helvetica,sans-Serif" font-size="10.00">IsValidPair&lt; Pooling2dLayer,</text>
@@ -60,9 +60,9 @@
 </a>
 </g>
 </g>
-<!-- Node1275&#45;&gt;Node1278 -->
+<!-- Node1276&#45;&gt;Node1279 -->
 <g id="edge3" class="edge">
-<title>Node1275&#45;&gt;Node1278</title>
+<title>Node1276&#45;&gt;Node1279</title>
 <path fill="none" stroke="midnightblue" d="M66.15,-51.37C76.58,-47.57 88.18,-43.61 99,-40.5 111.52,-36.9 124.94,-33.55 138.03,-30.55"/>
 <polygon fill="midnightblue" stroke="midnightblue" points="64.72,-48.17 56.57,-54.94 67.16,-54.73 64.72,-48.17"/>
 </g>

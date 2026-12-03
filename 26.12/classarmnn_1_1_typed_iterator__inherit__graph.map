@@ -1,0 +1,44 @@
+<map id="TypedIterator&lt; T, Base &gt;" name="TypedIterator&lt; T, Base &gt;">
+<area shape="rect" id="node1" title=" " alt="" coords="109,601,296,628"/>
+<area shape="rect" id="node3" href="$classarmnn_1_1_typed_iterator.html" title=" " alt="" coords="560,31,728,73"/>
+<area shape="rect" id="node5" href="$classarmnn_1_1_typed_iterator.html" title=" " alt="" coords="560,103,728,145"/>
+<area shape="rect" id="node8" href="$classarmnn_1_1_typed_iterator.html" title=" " alt="" coords="561,169,727,210"/>
+<area shape="rect" id="node10" href="$classarmnn_1_1_typed_iterator.html" title=" " alt="" coords="560,234,728,275"/>
+<area shape="rect" id="node12" href="$classarmnn_1_1_typed_iterator.html" title=" " alt="" coords="560,299,728,341"/>
+<area shape="rect" id="node14" href="$classarmnn_1_1_typed_iterator.html" title=" " alt="" coords="541,365,747,406"/>
+<area shape="rect" id="node17" href="$classarmnn_1_1_typed_iterator.html" title=" " alt="" coords="552,430,736,471"/>
+<area shape="rect" id="node19" href="$classarmnn_1_1_typed_iterator.html" title=" " alt="" coords="541,495,747,537"/>
+<area shape="rect" id="node21" href="$classarmnn_1_1_typed_iterator.html" title=" " alt="" coords="527,561,761,602"/>
+<area shape="rect" id="node23" href="$classarmnn_1_1_typed_iterator.html" title=" " alt="" coords="566,626,722,667"/>
+<area shape="rect" id="node25" href="$classarmnn_1_1_typed_iterator.html" title=" " alt="" coords="553,691,735,733"/>
+<area shape="rect" id="node27" href="$classarmnn_1_1_typed_iterator.html" title=" " alt="" coords="549,757,739,798"/>
+<area shape="rect" id="node29" href="$classarmnn_1_1_typed_iterator.html" title=" " alt="" coords="541,822,747,863"/>
+<area shape="rect" id="node32" href="$classarmnn_1_1_typed_iterator.html" title=" " alt="" coords="541,887,747,929"/>
+<area shape="rect" id="node34" href="$classarmnn_1_1_typed_iterator.html" title=" " alt="" coords="545,953,743,994"/>
+<area shape="rect" id="node37" href="$classarmnn_1_1_typed_iterator.html" title=" " alt="" coords="533,1018,755,1059"/>
+<area shape="rect" id="node39" href="$classarmnn_1_1_typed_iterator.html" title=" " alt="" coords="549,1083,739,1125"/>
+<area shape="rect" id="node41" href="$classarmnn_1_1_typed_iterator.html" title=" " alt="" coords="567,1149,721,1190"/>
+<area shape="rect" id="node2" title=" " alt="" coords="5,601,60,628"/>
+<area shape="rect" id="node4" href="$classarmnn_1_1_int32_encoder.html" title=" " alt="" coords="838,32,945,59"/>
+<area shape="rect" id="node6" href="$classarmnn_1_1_q_a_symm_s8_encoder.html" title=" " alt="" coords="816,83,967,109"/>
+<area shape="rect" id="node7" href="$classarmnn_1_1_q_symm_s8_encoder.html" title=" " alt="" coords="820,133,963,160"/>
+<area shape="rect" id="node9" href="$classarmnn_1_1_boolean_encoder.html" title=" " alt="" coords="828,184,955,211"/>
+<area shape="rect" id="node11" href="$classarmnn_1_1_q_symm16_encoder.html" title=" " alt="" coords="820,241,963,268"/>
+<area shape="rect" id="node13" href="$classarmnn_1_1_q_a_symm8_encoder.html" title=" " alt="" coords="820,296,963,323"/>
+<area shape="rect" id="node15" href="$classarmnn_1_1_int32_decoder.html" title=" " alt="" coords="837,347,946,373"/>
+<area shape="rect" id="node16" href="$classarmnn_1_1_scaled_int32_decoder.html" title=" " alt="" coords="815,397,967,424"/>
+<area shape="rect" id="node18" href="$classarmnn_1_1_int32_to_int32t_encoder.html" title=" " alt="" coords="812,448,971,475"/>
+<area shape="rect" id="node20" href="$classarmnn_1_1_boolean_decoder_bool.html" title=" " alt="" coords="812,503,971,529"/>
+<area shape="rect" id="node22" href="$classarmnn_1_1_int64_decoder.html" title=" " alt="" coords="837,568,946,595"/>
+<area shape="rect" id="node24" href="$classarmnn_1_1_float32_encoder.html" title=" " alt="" coords="830,633,953,660"/>
+<area shape="rect" id="node26" href="$classarmnn_1_1_int64_encoder.html" title=" " alt="" coords="838,692,945,719"/>
+<area shape="rect" id="node28" href="$classarmnn_1_1_float16_decoder.html" title=" " alt="" coords="829,743,954,769"/>
+<area shape="rect" id="node30" href="$classarmnn_1_1_boolean_decoder.html" title=" " alt="" coords="827,793,956,820"/>
+<area shape="rect" id="node31" href="$classarmnn_1_1_q_a_symm8_decoder.html" title=" " alt="" coords="819,844,964,871"/>
+<area shape="rect" id="node33" href="$classarmnn_1_1_q_symm16_decoder.html" title=" " alt="" coords="819,895,963,921"/>
+<area shape="rect" id="node35" href="$classarmnn_1_1_q_a_symm_s8_decoder.html" title=" " alt="" coords="815,945,968,972"/>
+<area shape="rect" id="node36" href="$classarmnn_1_1_q_symm_s8_decoder.html" title=" " alt="" coords="819,996,963,1023"/>
+<area shape="rect" id="node38" href="$classarmnn_1_1_int32_to_int32t_decoder.html" title=" " alt="" coords="811,1047,972,1073"/>
+<area shape="rect" id="node40" href="$classarmnn_1_1_float32_decoder.html" title=" " alt="" coords="829,1097,954,1124"/>
+<area shape="rect" id="node42" href="$classarmnn_1_1_float16_encoder.html" title=" " alt="" coords="830,1156,953,1183"/>
+</map>

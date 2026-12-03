@@ -1,0 +1,103 @@
+<map id="src/backends/cl/workloads/ClL2NormalizationFloatWorkload.cpp" name="src/backends/cl/workloads/ClL2NormalizationFloatWorkload.cpp">
+<area shape="rect" id="node1" title=" " alt="" coords="2759,5,3026,47"/>
+<area shape="rect" id="node2" href="$_cl_l2_normalization_float_workload_8hpp.html" title=" " alt="" coords="4471,95,4735,121"/>
+<area shape="rect" id="node29" href="$_tensor_handle_8hpp.html" title=" " alt="" coords="2823,623,2962,650"/>
+<area shape="rect" id="node64" href="$_cl_tensor_handle_8hpp.html" title=" " alt="" coords="1679,541,1845,568"/>
+<area shape="rect" id="node85" href="$_arm_compute_utils_8hpp.html" title=" " alt="" coords="3235,95,3483,121"/>
+<area shape="rect" id="node95" href="$_cl_workload_utils_8hpp.html" title=" " alt="" coords="311,541,466,568"/>
+<area shape="rect" id="node3" href="$_workload_8hpp.html" title=" " alt="" coords="4113,377,4336,404"/>
+<area shape="rect" id="node63" title=" " alt="" coords="4499,169,4707,225"/>
+<area shape="rect" id="node4" href="$_i_workload_8hpp.html" title=" " alt="" coords="4575,623,4690,650"/>
+<area shape="rect" id="node21" href="$_workload_info_8hpp.html" title=" " alt="" coords="4865,713,5112,739"/>
+<area shape="rect" id="node28" href="$_workload_data_8hpp.html" title=" " alt="" coords="4208,541,4351,568"/>
+<area shape="rect" id="node38" title=" " alt="" coords="3449,877,3534,903"/>
+<area shape="rect" id="node44" href="$_logging_8hpp.html" title=" " alt="" coords="3535,795,3682,821"/>
+<area shape="rect" id="node48" href="$_profiling_8hpp.html" title=" " alt="" coords="5217,459,5320,486"/>
+<area shape="rect" id="node62" title=" " alt="" coords="4071,452,4242,493"/>
+<area shape="rect" id="node5" href="$_types_8hpp.html" title=" " alt="" coords="4173,877,4306,903"/>
+<area shape="rect" id="node6" title=" " alt="" coords="4134,966,4190,993"/>
+<area shape="rect" id="node7" title=" " alt="" coords="4425,966,4512,993"/>
+<area shape="rect" id="node8" title=" " alt="" coords="2913,966,2984,993"/>
+<area shape="rect" id="node9" title=" " alt="" coords="5279,966,5346,993"/>
+<area shape="rect" id="node10" href="$_backend_id_8hpp.html" title=" " alt="" coords="3158,966,3275,993"/>
+<area shape="rect" id="node17" href="$_exceptions_8hpp.html" title=" " alt="" coords="3012,966,3133,993"/>
+<area shape="rect" id="node20" href="$_deprecated_8hpp.html" title=" " alt="" coords="4275,966,4401,993"/>
+<area shape="rect" id="node11" title=" " alt="" coords="3945,1048,4022,1075"/>
+<area shape="rect" id="node12" title=" " alt="" coords="2528,1048,2604,1075"/>
+<area shape="rect" id="node13" title=" " alt="" coords="2795,1048,2838,1075"/>
+<area shape="rect" id="node14" title=" " alt="" coords="3283,1048,3342,1075"/>
+<area shape="rect" id="node15" title=" " alt="" coords="3145,1048,3259,1075"/>
+<area shape="rect" id="node16" title=" " alt="" coords="4617,1048,4680,1075"/>
+<area shape="rect" id="node18" title=" " alt="" coords="1301,1048,1375,1075"/>
+<area shape="rect" id="node19" title=" " alt="" coords="3029,1048,3116,1075"/>
+<area shape="rect" id="node22" href="$_tensor_8hpp.html" title=" " alt="" coords="3171,795,3308,821"/>
+<area shape="rect" id="node23" href="$_optional_8hpp.html" title=" " alt="" coords="3840,877,3945,903"/>
+<area shape="rect" id="node26" title=" " alt="" coords="3111,877,3221,903"/>
+<area shape="rect" id="node27" title=" " alt="" coords="3559,877,3619,903"/>
+<area shape="rect" id="node24" title=" " alt="" coords="2747,966,2814,993"/>
+<area shape="rect" id="node25" title=" " alt="" coords="2048,966,2140,993"/>
+<area shape="rect" id="node39" href="$_descriptors_8hpp.html" title=" " alt="" coords="4137,713,4307,739"/>
+<area shape="rect" id="node43" title=" " alt="" coords="4886,869,5073,911"/>
+<area shape="rect" id="node30" href="$_i_tensor_handle_8hpp.html" title=" " alt="" coords="2821,713,2964,739"/>
+<area shape="rect" id="node33" href="$_types_utils_8hpp.html" title=" " alt="" coords="3039,713,3202,739"/>
+<area shape="rect" id="node35" href="$_assert_8hpp.html" title=" " alt="" coords="1713,795,1891,821"/>
+<area shape="rect" id="node37" href="$_compatible_types_8hpp.html" title=" " alt="" coords="3757,795,3996,821"/>
+<area shape="rect" id="node31" href="$_memory_sources_8hpp.html" title=" " alt="" coords="2049,795,2251,821"/>
+<area shape="rect" id="node32" href="$_ignore_unused_8hpp.html" title=" " alt="" coords="2553,795,2781,821"/>
+<area shape="rect" id="node34" title=" " alt="" coords="2655,966,2717,993"/>
+<area shape="rect" id="node36" title=" " alt="" coords="1846,877,1915,903"/>
+<area shape="rect" id="node40" href="$_descriptors_fwd_8hpp.html" title=" " alt="" coords="2327,795,2477,821"/>
+<area shape="rect" id="node41" title=" " alt="" coords="4274,795,4341,821"/>
+<area shape="rect" id="node42" title=" " alt="" coords="4365,795,4436,821"/>
+<area shape="rect" id="node45" href="$_utils_8hpp.html" title=" " alt="" coords="2705,877,2832,903"/>
+<area shape="rect" id="node46" title=" " alt="" coords="3745,877,3816,903"/>
+<area shape="rect" id="node47" title=" " alt="" coords="4681,877,4761,903"/>
+<area shape="rect" id="node49" href="$_profiling_event_8hpp.html" title=" " alt="" coords="5167,795,5307,821"/>
+<area shape="rect" id="node50" title=" " alt="" coords="5300,877,5357,903"/>
+<area shape="rect" id="node52" href="$_profiling_details_8hpp.html" title=" " alt="" coords="4869,541,5018,568"/>
+<area shape="rect" id="node56" href="$_i_profiler_8hpp.html" title=" " alt="" coords="5548,795,5693,821"/>
+<area shape="rect" id="node57" href="$_wall_clock_timer_8hpp.html" title=" " alt="" coords="5381,877,5532,903"/>
+<area shape="rect" id="node59" title=" " alt="" coords="5042,541,5106,568"/>
+<area shape="rect" id="node60" title=" " alt="" coords="5130,541,5189,568"/>
+<area shape="rect" id="node61" title=" " alt="" coords="5213,541,5263,568"/>
+<area shape="rect" id="node51" href="$_instrument_8hpp.html" title=" " alt="" coords="4588,966,4709,993"/>
+<area shape="rect" id="node53" title=" " alt="" coords="5186,713,5261,739"/>
+<area shape="rect" id="node54" href="$_serialize_layer_parameters_8hpp.html" title=" " alt="" coords="4765,623,4981,650"/>
+<area shape="rect" id="node55" href="$_json_utils_8hpp.html" title=" " alt="" coords="5106,623,5213,650"/>
+<area shape="rect" id="node58" href="$_dll_export_8hpp.html" title=" " alt="" coords="5401,966,5512,993"/>
+<area shape="rect" id="node65" href="$_arm_compute_tensor_handle_8hpp.html" title=" " alt="" coords="2542,616,2774,657"/>
+<area shape="rect" id="node66" title=" " alt="" coords="2337,705,2504,747"/>
+<area shape="rect" id="node68" href="$_arm_compute_tensor_utils_8hpp.html" title=" " alt="" coords="1049,616,1281,657"/>
+<area shape="rect" id="node75" href="$_half_8hpp.html" title=" " alt="" coords="400,713,476,739"/>
+<area shape="rect" id="node77" href="$_polymorphic_downcast_8hpp.html" title=" " alt="" coords="1396,705,1587,747"/>
+<area shape="rect" id="node78" title=" " alt="" coords="503,616,669,657"/>
+<area shape="rect" id="node79" title=" " alt="" coords="2033,616,2200,657"/>
+<area shape="rect" id="node80" title=" " alt="" coords="1959,705,2125,747"/>
+<area shape="rect" id="node81" title=" " alt="" coords="2225,623,2467,650"/>
+<area shape="rect" id="node82" title=" " alt="" coords="1356,623,1595,650"/>
+<area shape="rect" id="node83" href="$_i_cl_tensor_handle_8hpp.html" title=" " alt="" coords="1721,623,1958,650"/>
+<area shape="rect" id="node67" title=" " alt="" coords="2528,705,2695,747"/>
+<area shape="rect" id="node69" href="$_numeric_cast_8hpp.html" title=" " alt="" coords="1611,713,1833,739"/>
+<area shape="rect" id="node71" title=" " alt="" coords="501,713,706,739"/>
+<area shape="rect" id="node72" title=" " alt="" coords="730,713,957,739"/>
+<area shape="rect" id="node73" title=" " alt="" coords="981,713,1178,739"/>
+<area shape="rect" id="node74" title=" " alt="" coords="1203,705,1372,747"/>
+<area shape="rect" id="node70" title=" " alt="" coords="1915,795,1974,821"/>
+<area shape="rect" id="node76" title=" " alt="" coords="400,795,503,821"/>
+<area shape="rect" id="node84" title=" " alt="" coords="2149,705,2313,747"/>
+<area shape="rect" id="node86" href="$_tensor_utils_8hpp.html" title=" " alt="" coords="3276,623,3475,650"/>
+<area shape="rect" id="node87" title=" " alt="" coords="4308,177,4475,218"/>
+<area shape="rect" id="node88" title=" " alt="" coords="3040,177,3271,218"/>
+<area shape="rect" id="node89" href="$_neon_reduce_workload_8hpp.html" title=" " alt="" coords="3921,177,4131,218"/>
+<area shape="rect" id="node92" href="$_cl_reduce_workload_8hpp.html" title=" " alt="" coords="3451,184,3710,211"/>
+<area shape="rect" id="node90" href="$_neon_base_workload_8hpp.html" title=" " alt="" coords="4157,288,4335,315"/>
+<area shape="rect" id="node91" title=" " alt="" coords="3919,273,4133,329"/>
+<area shape="rect" id="node93" href="$_cl_base_workload_8hpp.html" title=" " alt="" coords="3739,288,3895,315"/>
+<area shape="rect" id="node94" title=" " alt="" coords="3447,281,3714,322"/>
+<area shape="rect" id="node96" href="$_b_float16_8hpp.html" title=" " alt="" coords="1663,877,1771,903"/>
+<area shape="rect" id="node97" href="$_open_cl_timer_8hpp.html" title=" " alt="" coords="1175,877,1325,903"/>
+<area shape="rect" id="node101" title=" " alt="" coords="5,616,172,657"/>
+<area shape="rect" id="node98" title=" " alt="" coords="1131,959,1297,1000"/>
+<area shape="rect" id="node99" title=" " alt="" coords="1321,959,1485,1000"/>
+<area shape="rect" id="node100" title=" " alt="" coords="1063,966,1106,993"/>
+</map>

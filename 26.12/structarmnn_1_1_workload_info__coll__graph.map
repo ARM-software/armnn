@@ -1,0 +1,9 @@
+<map id="WorkloadInfo" name="WorkloadInfo">
+<area shape="rect" id="node1" title="Contains information about TensorInfos of a layer." alt="" coords="155,499,263,525"/>
+<area shape="rect" id="node2" href="$classarmnn_1_1_optional.html" title=" " alt="" coords="13,395,185,421"/>
+<area shape="rect" id="node3" href="$classarmnn_1_1_optional_reference_switch.html" title="The default implementation is the non&#45;reference case." alt="" coords="97,81,284,123"/>
+<area shape="rect" id="node6" href="$classarmnn_1_1_optional_reference_switch.html" title=" " alt="" coords="115,200,301,256"/>
+<area shape="rect" id="node7" href="$classarmnn_1_1_optional.html" title=" " alt="" coords="209,395,433,421"/>
+<area shape="rect" id="node4" href="$classarmnn_1_1_optional_base.html" title="OptionalBase is the common functionality between reference and non&#45;reference optional types." alt="" coords="5,5,115,32"/>
+<area shape="rect" id="node5" href="$classarmnn_1_1_optional.html" title=" " alt="" coords="151,305,265,332"/>
+</map>

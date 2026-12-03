@@ -1,5 +1,14 @@
 var NAVTREEINDEX31 =
 {
+"classarmnn_1_1optimizations_1_1_convert_const_permute_layers_to_const_layers.html#a5a8476ffc04ce7460bb09ad50d1d23de":[8,0,0,1,10,2],
+"classarmnn_1_1optimizations_1_1_convert_const_permute_layers_to_const_layers.html#a8c7b0567ae0105ab79b589710e48fa34":[8,0,0,1,10,0],
+"classarmnn_1_1optimizations_1_1_convert_constants.html":[8,0,0,1,6],
+"classarmnn_1_1optimizations_1_1_convert_constants.html#a26e94033926a3d1236c41268dcbe739a":[8,0,0,1,6,1],
+"classarmnn_1_1optimizations_1_1_convert_constants.html#a47831303c57efc1f46d26934a3d773fb":[8,0,0,1,6,3],
+"classarmnn_1_1optimizations_1_1_convert_constants.html#ab77d31dcba039c99e638faeab9ff18e8":[8,0,0,1,6,2],
+"classarmnn_1_1optimizations_1_1_convert_constants.html#add082c626dfc99cc7f1521fa0223ae87":[8,0,0,1,6,0],
+"classarmnn_1_1optimizations_1_1_convert_fp32_network_to_fp16_impl.html":[8,0,0,1,11],
+"classarmnn_1_1optimizations_1_1_convert_fp32_network_to_fp16_impl.html#a2b3e400ddbdb7b3f846b47bb535dfd97":[8,0,0,1,11,1],
 "classarmnn_1_1optimizations_1_1_convert_fp32_network_to_fp16_impl.html#a8c54552a0f174237e8c7edeb7daf2684":[8,0,0,1,11,0],
 "classarmnn_1_1optimizations_1_1_convert_fp32_network_to_fp16_impl.html#aaa2a4663cec52a8aa89a93c7c8317183":[8,0,0,1,11,2],
 "classarmnn_1_1optimizations_1_1_delete_broadcast_to_impl.html":[8,0,0,1,12],
@@ -240,14 +249,5 @@ var NAVTREEINDEX31 =
 "classsdb_1_1_sample_dynamic_workload_factory.html#a95614d4751bdcb17307e50a091635efb":[8,0,9,3,1],
 "classsdb_1_1_sample_dynamic_workload_factory.html#adbc46a2b2ef95910c7d80b4b3a96fcfd":[8,0,9,3,5],
 "classsdb_1_1_sample_dynamic_workload_factory.html#ae5dac93c38aa9f9108f89b7f4acc2beb":[8,0,9,3,10],
-"classsdb_1_1_sample_dynamic_workload_factory.html#aed0a782f32856bde72bc10d9381dc11e":[8,0,9,3,11],
-"classsdb_1_1_sample_dynamic_workload_factory.html#aee35fae1c95c20630e13297e4c8abe89":[8,0,9,3,9],
-"classsdb_1_1_sample_dynamic_workload_factory.html#afeebce3ac305675b16d1065d0cb5a362":[8,0,9,3,8],
-"classsdb_1_1_sample_memory_manager.html":[8,0,9,4],
-"classsdb_1_1_sample_memory_manager.html#a1a5dddc8911f6189f9ca01394c59faaf":[8,0,9,4,7],
-"classsdb_1_1_sample_memory_manager.html#a21dfb49c3ec675ca25a5eb618fe52b07":[8,0,9,4,3],
-"classsdb_1_1_sample_memory_manager.html#a23914247fca64ea533f20cc05de885ac":[8,0,9,4,1],
-"classsdb_1_1_sample_memory_manager.html#ab236ab01a8959f4b273b388c09548238":[8,0,9,4,5],
-"classsdb_1_1_sample_memory_manager.html#ab71f9befecfa3625d0f4e8879cb06f4f":[8,0,9,4,2],
-"classsdb_1_1_sample_memory_manager.html#ad77e2ff0dd2e7e4c129dd05307404b2d":[8,0,9,4,6]
+"classsdb_1_1_sample_dynamic_workload_factory.html#aed0a782f32856bde72bc10d9381dc11e":[8,0,9,3,11]
 };

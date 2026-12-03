@@ -1,0 +1,11 @@
+<map id="Optimization" name="Optimization">
+<area shape="rect" id="node1" title=" " alt="" coords="5,229,112,255"/>
+<area shape="rect" id="node2" href="$classarmnn_1_1_optimize_for_type_impl.html" title=" " alt="" coords="672,5,948,76"/>
+<area shape="rect" id="node4" href="$classarmnn_1_1_optimize_for_type_impl.html" title=" " alt="" coords="681,192,939,263"/>
+<area shape="rect" id="node6" href="$classarmnn_1_1_optimize_for_type_impl.html" title="Wrapper Optimization base class that calls Wrapped::Run() for every layer of type BaseType." alt="" coords="182,132,362,173"/>
+<area shape="rect" id="node8" href="$classarmnn_1_1_optimize_for_type_impl_3_01_layer_00_01_wrapped_01_4.html" title="Specialization that calls Wrapped::Run() for any layer type." alt="" coords="192,280,352,321"/>
+<area shape="rect" id="node9" href="$classarmnn_1_1optimizations_1_1_convert_constants.html" title=" " alt="" coords="161,345,383,387"/>
+<area shape="rect" id="node3" href="$classarmnn_1_1_optimize_for_exclusive_connection.html" title=" " alt="" coords="997,20,1248,61"/>
+<area shape="rect" id="node5" href="$classarmnn_1_1_optimize_for_connection.html" title=" " alt="" coords="1035,199,1210,255"/>
+<area shape="rect" id="node7" href="$classarmnn_1_1_optimize_for_type.html" title=" " alt="" coords="704,113,916,155"/>
+</map>

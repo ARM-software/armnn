@@ -1,0 +1,8 @@
+<map id="RefBatchNormalizationWorkload" name="RefBatchNormalizationWorkload">
+<area shape="rect" id="node1" title=" " alt="" coords="29,365,263,392"/>
+<area shape="rect" id="node2" href="$classarmnn_1_1_ref_base_workload.html" title=" " alt="" coords="5,275,287,316"/>
+<area shape="rect" id="node3" href="$classarmnn_1_1_base_workload.html" title=" " alt="" coords="13,95,268,121"/>
+<area shape="rect" id="node6" href="$classarmnn_1_1_ref_base_workload.html" title=" " alt="" coords="163,171,439,197"/>
+<area shape="rect" id="node4" href="$classarmnn_1_1_i_workload.html" title="Workload interface to enqueue a layer computation." alt="" coords="31,5,117,32"/>
+<area shape="rect" id="node5" href="$structarmnn_1_1_queue_descriptor.html" title=" " alt="" coords="142,5,273,32"/>
+</map>

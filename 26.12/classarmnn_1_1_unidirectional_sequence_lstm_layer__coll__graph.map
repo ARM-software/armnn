@@ -1,0 +1,12 @@
+<map id="UnidirectionalSequenceLstmLayer" name="UnidirectionalSequenceLstmLayer">
+<area shape="rect" id="node1" title="This layer represents a LSTM operation." alt="" coords="1091,140,1299,181"/>
+<area shape="rect" id="node2" href="$classarmnn_1_1_layer_with_parameters.html" title=" " alt="" coords="679,5,842,47"/>
+<area shape="rect" id="node3" href="$classarmnn_1_1_layer.html" title=" " alt="" coords="197,19,256,46"/>
+<area shape="rect" id="node5" href="$classarmnn_1_1_layer_with_parameters.html" title=" " alt="" coords="305,41,468,83"/>
+<area shape="rect" id="node4" href="$classarmnn_1_1_i_connectable_layer.html" title="Interface for a layer that is connectable to other layers via InputSlots and OutputSlots." alt="" coords="5,19,148,46"/>
+<area shape="rect" id="node6" href="$structarmnn_1_1_lstm_opt_projection_parameters.html" title=" " alt="" coords="653,71,869,98"/>
+<area shape="rect" id="node7" href="$structarmnn_1_1_lstm_basic_parameters.html" title=" " alt="" coords="679,122,842,149"/>
+<area shape="rect" id="node8" href="$structarmnn_1_1_lstm_opt_peephole_parameters.html" title=" " alt="" coords="655,173,866,199"/>
+<area shape="rect" id="node9" href="$structarmnn_1_1_lstm_opt_layer_norm_parameters.html" title=" " alt="" coords="649,223,872,250"/>
+<area shape="rect" id="node10" href="$structarmnn_1_1_lstm_opt_cifg_parameters.html" title=" " alt="" coords="672,274,849,301"/>
+</map>

@@ -1,0 +1,7 @@
+<map id="NeonReduceWorkload" name="NeonReduceWorkload">
+<area shape="rect" id="node1" title=" " alt="" coords="55,337,221,364"/>
+<area shape="rect" id="node2" href="$classarmnn_1_1_neon_base_workload.html" title=" " alt="" coords="32,247,244,288"/>
+<area shape="rect" id="node3" href="$classarmnn_1_1_base_workload.html" title=" " alt="" coords="5,81,260,108"/>
+<area shape="rect" id="node5" href="$classarmnn_1_1_neon_base_workload.html" title=" " alt="" coords="154,157,442,184"/>
+<area shape="rect" id="node4" href="$classarmnn_1_1_i_workload.html" title="Workload interface to enqueue a layer computation." alt="" coords="89,5,176,32"/>
+</map>

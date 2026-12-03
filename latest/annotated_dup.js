@@ -533,6 +533,7 @@ var annotated_dup =
       [ "StringifyLayerParameters< TransposeConvolution2dDescriptor >", "structarmnn_1_1_stringify_layer_parameters_3_01_transpose_convolution2d_descriptor_01_4.html", null ],
       [ "StringifyLayerParameters< TransposeDescriptor >", "structarmnn_1_1_stringify_layer_parameters_3_01_transpose_descriptor_01_4.html", null ],
       [ "StringifyLayerParameters< ViewsDescriptor >", "structarmnn_1_1_stringify_layer_parameters_3_01_views_descriptor_01_4.html", null ],
+      [ "Sme2CmeInfo", "structarmnn_1_1_sme2_cme_info.html", "structarmnn_1_1_sme2_cme_info" ],
       [ "SubgraphViewSelector", "classarmnn_1_1_subgraph_view_selector.html", "classarmnn_1_1_subgraph_view_selector" ],
       [ "WallClockTimer", "classarmnn_1_1_wall_clock_timer.html", "classarmnn_1_1_wall_clock_timer" ],
       [ "MockTensorHandleFactory", "classarmnn_1_1_mock_tensor_handle_factory.html", "classarmnn_1_1_mock_tensor_handle_factory" ],

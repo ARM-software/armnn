@@ -38,7 +38,7 @@
   <img alt="ArmNN" src="Arm_NN_horizontal_blue.png" style="max-width: 15rem; margin-top: .5rem; margin-left 13px"/>
   <td id="projectalign" style="padding-left: 0.9em;">
    <div id="projectname">
-   &#160;<span id="projectnumber">26.07</span>
+   &#160;<span id="projectnumber">26.12</span>
    </div>
   </td>
  </tr>
@@ -1254,6 +1254,8 @@ Classes</h2></td></tr>
 <tr class="memitem:"><td class="memItemLeft" align="right" valign="top">struct &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structarmnn_1_1_stringify_layer_parameters_3_01_transpose_descriptor_01_4.html">StringifyLayerParameters&lt; TransposeDescriptor &gt;</a></td></tr>
 <tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:"><td class="memItemLeft" align="right" valign="top">struct &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structarmnn_1_1_stringify_layer_parameters_3_01_views_descriptor_01_4.html">StringifyLayerParameters&lt; ViewsDescriptor &gt;</a></td></tr>
+<tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:"><td class="memItemLeft" align="right" valign="top">struct &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="structarmnn_1_1_sme2_cme_info.html">Sme2CmeInfo</a></td></tr>
 <tr class="separator:"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:"><td class="memItemLeft" align="right" valign="top">class &#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="classarmnn_1_1_subgraph_view_selector.html">SubgraphViewSelector</a></td></tr>
 <tr class="memdesc:"><td class="mdescLeft">&#160;</td><td class="mdescRight">Algorithm that splits a <a class="el" href="classarmnn_1_1_graph.html">Graph</a> into Subgraphs based on a filtering of layers (e.g.  <a href="classarmnn_1_1_subgraph_view_selector.html#details">More...</a><br /></td></tr>
@@ -3198,6 +3200,12 @@ Functions</h2></td></tr>
 <tr class="memitem:a2386397752b62040e3b0647e8bc4dc70"><td class="memTemplParams" colspan="2">template&lt;typename DescriptorType &gt; </td></tr>
 <tr class="memitem:a2386397752b62040e3b0647e8bc4dc70"><td class="memTemplItemLeft" align="right" valign="top">void&#160;</td><td class="memTemplItemRight" valign="bottom"><a class="el" href="namespacearmnn.html#a2386397752b62040e3b0647e8bc4dc70">ProfilingUpdateDescriptions</a> (const std::string &amp;name, const DescriptorType &amp;desc, const <a class="el" href="structarmnn_1_1_workload_info.html">WorkloadInfo</a> &amp;infos, const arm::pipe::ProfilingGuid guid)</td></tr>
 <tr class="separator:a2386397752b62040e3b0647e8bc4dc70"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a182569343e2dcf906fd6b8e7ab9b6a6a"><td class="memItemLeft" align="right" valign="top"><a class="el" href="structarmnn_1_1_sme2_cme_info.html">Sme2CmeInfo</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespacearmnn.html#a182569343e2dcf906fd6b8e7ab9b6a6a">decode_sme2_cme_info</a> (const std::vector&lt; uint64_t &gt; &amp;values)</td></tr>
+<tr class="separator:a182569343e2dcf906fd6b8e7ab9b6a6a"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:a4dc2c6fcedc1fcf4e5fc4ce6b407e978"><td class="memItemLeft" align="right" valign="top">std::vector&lt; uint32_t &gt;&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespacearmnn.html#a4dc2c6fcedc1fcf4e5fc4ce6b407e978">present_cpu_ids</a> (const std::string &amp;text)</td></tr>
+<tr class="separator:a4dc2c6fcedc1fcf4e5fc4ce6b407e978"><td class="memSeparator" colspan="2">&#160;</td></tr>
+<tr class="memitem:af37f95991f484b35d4d6f24c85ba04a7"><td class="memItemLeft" align="right" valign="top"><a class="el" href="structarmnn_1_1_sme2_cme_info.html">Sme2CmeInfo</a>&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespacearmnn.html#af37f95991f484b35d4d6f24c85ba04a7">detect_num_smcus</a> ()</td></tr>
+<tr class="separator:af37f95991f484b35d4d6f24c85ba04a7"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:a80b768ab24852c29e9a638a11ce77ab2"><td class="memItemLeft" align="right" valign="top">void&#160;</td><td class="memItemRight" valign="bottom"><a class="el" href="namespacearmnn.html#a80b768ab24852c29e9a638a11ce77ab2">ApplySme2ShapePolicy</a> (const <a class="el" href="classarmnn_1_1_graph.html">Graph</a> &amp;graph, bool reduceFp32ToFp16, <a class="el" href="namespacearmnn.html#a5b6893cda5b69359a4244c06054da18f">ModelOptions</a> &amp;modelOptions)</td></tr>
 <tr class="separator:a80b768ab24852c29e9a638a11ce77ab2"><td class="memSeparator" colspan="2">&#160;</td></tr>
 <tr class="memitem:afce94270d9c4a51cd0c4ac6a58af4e26"><td class="memTemplParams" colspan="2">template&lt;typename Delegate &gt; </td></tr>
@@ -7934,26 +7942,49 @@ Variables</h2></td></tr>
       </table>
 </div><div class="memdoc">
 
-<p class="definition">Definition at line <a class="el" href="_sme2_shape_policy_8cpp_source.html#l00439">439</a> of file <a class="el" href="_sme2_shape_policy_8cpp_source.html">Sme2ShapePolicy.cpp</a>.</p>
-<div class="fragment"><div class="line"><a name="l00440"></a><span class="lineno">  440</span>&#160;{</div>
-<div class="line"><a name="l00441"></a><span class="lineno">  441</span>&#160;    <span class="keyword">const</span> Sme2ShapeProfile profile = BuildSme2ShapeProfile(graph, reduceFp32ToFp16);</div>
-<div class="line"><a name="l00442"></a><span class="lineno">  442</span>&#160;    <span class="keywordflow">if</span> (profile.m_GemmLikeOps == 0)</div>
-<div class="line"><a name="l00443"></a><span class="lineno">  443</span>&#160;    {</div>
-<div class="line"><a name="l00444"></a><span class="lineno">  444</span>&#160;        <span class="keywordflow">return</span>;</div>
-<div class="line"><a name="l00445"></a><span class="lineno">  445</span>&#160;    }</div>
-<div class="line"><a name="l00446"></a><span class="lineno">  446</span>&#160; </div>
-<div class="line"><a name="l00447"></a><span class="lineno">  447</span>&#160;    <span class="keyword">const</span> <span class="keywordtype">bool</span> smeEnabled = !ShouldDisableSme(profile);</div>
-<div class="line"><a name="l00448"></a><span class="lineno">  448</span>&#160;    <span class="keyword">const</span> <span class="keywordtype">bool</span> sveEnabled = <span class="keyword">true</span>;</div>
-<div class="line"><a name="l00449"></a><span class="lineno">  449</span>&#160;    <span class="keyword">const</span> <span class="keywordtype">unsigned</span> <span class="keywordtype">int</span> requestedThreads = GetCpuAccNumberOfThreads(modelOptions);</div>
-<div class="line"><a name="l00450"></a><span class="lineno">  450</span>&#160;    <span class="keyword">const</span> <span class="keywordtype">unsigned</span> <span class="keywordtype">int</span> selectedThreads = SelectNumberOfThreads(profile, requestedThreads);</div>
-<div class="line"><a name="l00451"></a><span class="lineno">  451</span>&#160; </div>
-<div class="line"><a name="l00452"></a><span class="lineno">  452</span>&#160;    modelOptions.push_back(BackendOptions(<span class="stringliteral">&quot;CpuAcc&quot;</span>, {{<span class="stringliteral">&quot;SmeEnabled&quot;</span>, smeEnabled}, {<span class="stringliteral">&quot;SveEnabled&quot;</span>, sveEnabled}}));</div>
-<div class="line"><a name="l00453"></a><span class="lineno">  453</span>&#160;    <span class="keywordflow">if</span> (selectedThreads != requestedThreads)</div>
-<div class="line"><a name="l00454"></a><span class="lineno">  454</span>&#160;    {</div>
-<div class="line"><a name="l00455"></a><span class="lineno">  455</span>&#160;        modelOptions.push_back(BackendOptions(<span class="stringliteral">&quot;CpuAcc&quot;</span>, {{<span class="stringliteral">&quot;NumberOfThreads&quot;</span>, selectedThreads}}));</div>
-<div class="line"><a name="l00456"></a><span class="lineno">  456</span>&#160;    }</div>
-<div class="line"><a name="l00457"></a><span class="lineno">  457</span>&#160;}</div>
+<p class="definition">Definition at line <a class="el" href="_sme2_shape_policy_8cpp_source.html#l00497">497</a> of file <a class="el" href="_sme2_shape_policy_8cpp_source.html">Sme2ShapePolicy.cpp</a>.</p>
+<div class="fragment"><div class="line"><a name="l00498"></a><span class="lineno">  498</span>&#160;{</div>
+<div class="line"><a name="l00499"></a><span class="lineno">  499</span>&#160;    <span class="keyword">static</span> <span class="keyword">const</span> Sme2CmeInfo cmeInfo = <a class="code" href="namespacearmnn.html#af37f95991f484b35d4d6f24c85ba04a7">detect_num_smcus</a>();</div>
+<div class="line"><a name="l00500"></a><span class="lineno">  500</span>&#160;    <span class="keyword">const</span> <span class="keywordtype">bool</span> multipleSmcus = cmeInfo.m_CountKnown &amp;&amp; cmeInfo.m_Count &gt;= 2U;</div>
+<div class="line"><a name="l00501"></a><span class="lineno">  501</span>&#160;<span class="preprocessor">#if defined(__ANDROID__)</span></div>
+<div class="line"><a name="l00502"></a><span class="lineno">  502</span>&#160;    <span class="keyword">static</span> <span class="keyword">const</span> <span class="keywordtype">bool</span> logged = [&amp;]</div>
+<div class="line"><a name="l00503"></a><span class="lineno">  503</span>&#160;    {</div>
+<div class="line"><a name="l00504"></a><span class="lineno">  504</span>&#160;        __android_log_print(ANDROID_LOG_INFO, <span class="stringliteral">&quot;ArmNN-CME&quot;</span>,</div>
+<div class="line"><a name="l00505"></a><span class="lineno">  505</span>&#160;            <span class="stringliteral">&quot;SMCU count known=%d count=%u topology_override=%d requested_threads=%u&quot;</span>,</div>
+<div class="line"><a name="l00506"></a><span class="lineno">  506</span>&#160;            cmeInfo.m_CountKnown, cmeInfo.m_Count, multipleSmcus, GetCpuAccNumberOfThreads(modelOptions));</div>
+<div class="line"><a name="l00507"></a><span class="lineno">  507</span>&#160;        <span class="keywordflow">return</span> <span class="keyword">true</span>;</div>
+<div class="line"><a name="l00508"></a><span class="lineno">  508</span>&#160;    }();</div>
+<div class="line"><a name="l00509"></a><span class="lineno">  509</span>&#160;    (void)logged;</div>
+<div class="line"><a name="l00510"></a><span class="lineno">  510</span>&#160;<span class="preprocessor">#endif</span></div>
+<div class="line"><a name="l00511"></a><span class="lineno">  511</span>&#160;    <span class="keyword">const</span> Sme2ShapeProfile profile = BuildSme2ShapeProfile(graph, reduceFp32ToFp16);</div>
+<div class="line"><a name="l00512"></a><span class="lineno">  512</span>&#160;    <span class="keywordflow">if</span> (profile.m_GemmLikeOps == 0)</div>
+<div class="line"><a name="l00513"></a><span class="lineno">  513</span>&#160;    {</div>
+<div class="line"><a name="l00514"></a><span class="lineno">  514</span>&#160;        <span class="keywordflow">return</span>;</div>
+<div class="line"><a name="l00515"></a><span class="lineno">  515</span>&#160;    }</div>
+<div class="line"><a name="l00516"></a><span class="lineno">  516</span>&#160; </div>
+<div class="line"><a name="l00517"></a><span class="lineno">  517</span>&#160;    <span class="keyword">const</span> <span class="keywordtype">bool</span> smeEnabled = multipleSmcus ? !IsExcludedQuantizedGraph(profile) : !ShouldDisableSme(profile);</div>
+<div class="line"><a name="l00518"></a><span class="lineno">  518</span>&#160;    <span class="keyword">const</span> <span class="keywordtype">bool</span> sveEnabled = <span class="keyword">true</span>;</div>
+<div class="line"><a name="l00519"></a><span class="lineno">  519</span>&#160;    <span class="keyword">const</span> <span class="keywordtype">unsigned</span> <span class="keywordtype">int</span> requestedThreads = GetCpuAccNumberOfThreads(modelOptions);</div>
+<div class="line"><a name="l00520"></a><span class="lineno">  520</span>&#160;    <span class="keyword">const</span> <span class="keywordtype">unsigned</span> <span class="keywordtype">int</span> selectedThreads = SelectNumberOfThreads(profile, requestedThreads);</div>
+<div class="line"><a name="l00521"></a><span class="lineno">  521</span>&#160; </div>
+<div class="line"><a name="l00522"></a><span class="lineno">  522</span>&#160;<span class="preprocessor">#if defined(__ANDROID__)</span></div>
+<div class="line"><a name="l00523"></a><span class="lineno">  523</span>&#160;    <span class="keywordflow">if</span> (multipleSmcus &amp;&amp; selectedThreads != requestedThreads)</div>
+<div class="line"><a name="l00524"></a><span class="lineno">  524</span>&#160;    {</div>
+<div class="line"><a name="l00525"></a><span class="lineno">  525</span>&#160;        __android_log_print(ANDROID_LOG_INFO, <span class="stringliteral">&quot;ArmNN-CME&quot;</span>,</div>
+<div class="line"><a name="l00526"></a><span class="lineno">  526</span>&#160;            <span class="stringliteral">&quot;Stock worker cap retained: requested=%u selected=%u&quot;</span>, requestedThreads, selectedThreads);</div>
+<div class="line"><a name="l00527"></a><span class="lineno">  527</span>&#160;    }</div>
+<div class="line"><a name="l00528"></a><span class="lineno">  528</span>&#160;<span class="preprocessor">#endif</span></div>
+<div class="line"><a name="l00529"></a><span class="lineno">  529</span>&#160; </div>
+<div class="line"><a name="l00530"></a><span class="lineno">  530</span>&#160;    modelOptions.push_back(BackendOptions(<span class="stringliteral">&quot;CpuAcc&quot;</span>, {{<span class="stringliteral">&quot;SmeEnabled&quot;</span>, smeEnabled}, {<span class="stringliteral">&quot;SveEnabled&quot;</span>, sveEnabled}}));</div>
+<div class="line"><a name="l00531"></a><span class="lineno">  531</span>&#160;    <span class="keywordflow">if</span> (selectedThreads != requestedThreads)</div>
+<div class="line"><a name="l00532"></a><span class="lineno">  532</span>&#160;    {</div>
+<div class="line"><a name="l00533"></a><span class="lineno">  533</span>&#160;        modelOptions.push_back(BackendOptions(<span class="stringliteral">&quot;CpuAcc&quot;</span>, {{<span class="stringliteral">&quot;NumberOfThreads&quot;</span>, selectedThreads}}));</div>
+<div class="line"><a name="l00534"></a><span class="lineno">  534</span>&#160;    }</div>
+<div class="line"><a name="l00535"></a><span class="lineno">  535</span>&#160;}</div>
+<div class="ttc" id="anamespacearmnn_html_af37f95991f484b35d4d6f24c85ba04a7"><div class="ttname"><a href="namespacearmnn.html#af37f95991f484b35d4d6f24c85ba04a7">armnn::detect_num_smcus</a></div><div class="ttdeci">Sme2CmeInfo detect_num_smcus()</div><div class="ttdef"><b>Definition:</b> <a href="_sme2_cme_info_8hpp_source.html#l00090">Sme2CmeInfo.hpp:90</a></div></div>
 </div><!-- fragment -->
+<p class="reference">References <a class="el" href="_sme2_cme_info_8hpp_source.html#l00090">detect_num_smcus()</a>, <a class="el" href="_sme2_cme_info_8hpp_source.html#l00023">Sme2CmeInfo::m_Count</a>, and <a class="el" href="_sme2_cme_info_8hpp_source.html#l00022">Sme2CmeInfo::m_CountKnown</a>.</p>
+
 </div>
 </div>
 <a id="a8d7f3a7a0fe8288ea3098203e66821a7"></a>
@@ -19559,6 +19590,62 @@ Variables</h2></td></tr>
 
 </div>
 </div>
+<a id="a182569343e2dcf906fd6b8e7ab9b6a6a"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a182569343e2dcf906fd6b8e7ab9b6a6a">&#9670;&nbsp;</a></span>decode_sme2_cme_info()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="structarmnn_1_1_sme2_cme_info.html">Sme2CmeInfo</a> armnn::decode_sme2_cme_info </td>
+          <td>(</td>
+          <td class="paramtype">const std::vector&lt; uint64_t &gt; &amp;&#160;</td>
+          <td class="paramname"><em>values</em></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">inline</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p class="definition">Definition at line <a class="el" href="_sme2_cme_info_8hpp_source.html#l00028">28</a> of file <a class="el" href="_sme2_cme_info_8hpp_source.html">Sme2CmeInfo.hpp</a>.</p>
+<div class="fragment"><div class="line"><a name="l00029"></a><span class="lineno">   29</span>&#160;{</div>
+<div class="line"><a name="l00030"></a><span class="lineno">   30</span>&#160;    <span class="keywordflow">if</span> (values.empty()) { <span class="keywordflow">return</span> {}; }</div>
+<div class="line"><a name="l00031"></a><span class="lineno">   31</span>&#160;    uint32_t privateUnits = 0;</div>
+<div class="line"><a name="l00032"></a><span class="lineno">   32</span>&#160;    std::map&lt;uint32_t, uint32_t&gt; sharedGroups;</div>
+<div class="line"><a name="l00033"></a><span class="lineno">   33</span>&#160;    <span class="keywordflow">for</span> (<span class="keyword">const</span> uint64_t smidr : values)</div>
+<div class="line"><a name="l00034"></a><span class="lineno">   34</span>&#160;    {</div>
+<div class="line"><a name="l00035"></a><span class="lineno">   35</span>&#160;        <span class="keyword">const</span> uint32_t nsmc = (smidr &gt;&gt; 56U) &amp; 0xFU;</div>
+<div class="line"><a name="l00036"></a><span class="lineno">   36</span>&#160;        <span class="keyword">const</span> uint32_t sh = (smidr &gt;&gt; 13U) &amp; 0x3U;</div>
+<div class="line"><a name="l00037"></a><span class="lineno">   37</span>&#160;        <span class="keyword">const</span> uint32_t affinity2 = (smidr &gt;&gt; 32U) &amp; 0xFFFFFU;</div>
+<div class="line"><a name="l00038"></a><span class="lineno">   38</span>&#160;        <span class="keyword">const</span> uint32_t affinity = smidr &amp; 0xFFFU;</div>
+<div class="line"><a name="l00039"></a><span class="lineno">   39</span>&#160;        <span class="keyword">const</span> uint32_t groupId = (affinity2 &lt;&lt; 12U) | affinity;</div>
+<div class="line"><a name="l00040"></a><span class="lineno">   40</span>&#160;        <span class="keywordflow">if</span> (nsmc == 0xFU || sh == 0x1U) { <span class="keywordflow">return</span> {}; }</div>
+<div class="line"><a name="l00041"></a><span class="lineno">   41</span>&#160;        <span class="comment">// SH=0 uses the low Affinity field alone to indicate sharing.</span></div>
+<div class="line"><a name="l00042"></a><span class="lineno">   42</span>&#160;        <span class="keywordflow">if</span> (sh == 0x2U || (sh == 0x0U &amp;&amp; affinity == 0U))</div>
+<div class="line"><a name="l00043"></a><span class="lineno">   43</span>&#160;        {</div>
+<div class="line"><a name="l00044"></a><span class="lineno">   44</span>&#160;            <span class="keywordflow">if</span> (nsmc != 0U) { <span class="keywordflow">return</span> {}; }</div>
+<div class="line"><a name="l00045"></a><span class="lineno">   45</span>&#160;            ++privateUnits;</div>
+<div class="line"><a name="l00046"></a><span class="lineno">   46</span>&#160;            <span class="keywordflow">continue</span>;</div>
+<div class="line"><a name="l00047"></a><span class="lineno">   47</span>&#160;        }</div>
+<div class="line"><a name="l00048"></a><span class="lineno">   48</span>&#160;        <span class="keyword">const</span> <span class="keyword">auto</span> inserted = sharedGroups.emplace(groupId, nsmc);</div>
+<div class="line"><a name="l00049"></a><span class="lineno">   49</span>&#160;        <span class="keywordflow">if</span> (!inserted.second &amp;&amp; inserted.first-&gt;second != nsmc) { <span class="keywordflow">return</span> {}; }</div>
+<div class="line"><a name="l00050"></a><span class="lineno">   50</span>&#160;    }</div>
+<div class="line"><a name="l00051"></a><span class="lineno">   51</span>&#160;    uint32_t count = privateUnits;</div>
+<div class="line"><a name="l00052"></a><span class="lineno">   52</span>&#160;    <span class="keywordflow">for</span> (<span class="keyword">const</span> <span class="keyword">auto</span>&amp; group : sharedGroups) { count += group.second + 1U; }</div>
+<div class="line"><a name="l00053"></a><span class="lineno">   53</span>&#160;    <span class="keywordflow">return</span> {<span class="keyword">true</span>, count};</div>
+<div class="line"><a name="l00054"></a><span class="lineno">   54</span>&#160;}</div>
+</div><!-- fragment -->
+<p class="reference">Referenced by <a class="el" href="_sme2_cme_info_8hpp_source.html#l00090">detect_num_smcus()</a>.</p>
+
+</div>
+</div>
 <a id="a54b5cdfd05fbf12371e66cb52ec81507"></a>
 <h2 class="memtitle"><span class="permalink"><a href="#a54b5cdfd05fbf12371e66cb52ec81507">&#9670;&nbsp;</a></span>DeleteAsType()</h2>
 
@@ -19900,6 +19987,70 @@ Variables</h2></td></tr>
 <div class="line"><a name="l00056"></a><span class="lineno">   56</span>&#160;}</div>
 </div><!-- fragment -->
 <p class="reference">Referenced by <a class="el" href="_base_iterator_8hpp_source.html#l00880">ScaledInt32PerAxisDecoder::DecodeTensor()</a>, <a class="el" href="_base_iterator_8hpp_source.html#l00124">QASymm8Decoder::DecodeTensor()</a>, <a class="el" href="_base_iterator_8hpp_source.html#l00158">QASymmS8Decoder::DecodeTensor()</a>, <a class="el" href="_base_iterator_8hpp_source.html#l00192">QSymmS8Decoder::DecodeTensor()</a>, <a class="el" href="_base_iterator_8hpp_source.html#l00226">QSymm16Decoder::DecodeTensor()</a>, <a class="el" href="_base_iterator_8hpp_source.html#l00813">QSymm8PerAxisDecoder::DecodeTensor()</a>, <a class="el" href="_ref_workload_utils_8hpp_source.html#l00102">Dequantize()</a>, <a class="el" href="_quantize_helper_8hpp_source.html#l00030">SelectiveQuantizer&lt; T, DoQuantize &gt;::Dequantize()</a>, <a class="el" href="_base_iterator_8hpp_source.html#l00845">QSymm8PerAxisEncoder::Get()</a>, <a class="el" href="_base_iterator_8hpp_source.html#l00925">QSymm16PerAxisEncoder::Get()</a>, <a class="el" href="_base_iterator_8hpp_source.html#l00120">QASymm8Decoder::Get()</a>, <a class="el" href="_base_iterator_8hpp_source.html#l00154">QASymmS8Decoder::Get()</a>, <a class="el" href="_base_iterator_8hpp_source.html#l00188">QSymmS8Decoder::Get()</a>, <a class="el" href="_base_iterator_8hpp_source.html#l00222">QSymm16Decoder::Get()</a>, <a class="el" href="_base_iterator_8hpp_source.html#l00500">QASymm8Encoder::Get()</a>, <a class="el" href="_base_iterator_8hpp_source.html#l00524">QASymmS8Encoder::Get()</a>, <a class="el" href="_base_iterator_8hpp_source.html#l00548">QSymmS8Encoder::Get()</a>, <a class="el" href="_base_iterator_8hpp_source.html#l00572">QSymm16Encoder::Get()</a>, <a class="el" href="_base_iterator_8hpp_source.html#l00802">QSymm8PerAxisDecoder::Get()</a>, <a class="el" href="_base_iterator_8hpp_source.html#l00869">ScaledInt32PerAxisDecoder::Get()</a>, and <a class="el" href="_network_8cpp_source.html#l01977">IsTfLiteTurboModel()</a>.</p>
+
+</div>
+</div>
+<a id="af37f95991f484b35d4d6f24c85ba04a7"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#af37f95991f484b35d4d6f24c85ba04a7">&#9670;&nbsp;</a></span>detect_num_smcus()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname"><a class="el" href="structarmnn_1_1_sme2_cme_info.html">Sme2CmeInfo</a> armnn::detect_num_smcus </td>
+          <td>(</td>
+          <td class="paramname"></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">inline</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p class="definition">Definition at line <a class="el" href="_sme2_cme_info_8hpp_source.html#l00090">90</a> of file <a class="el" href="_sme2_cme_info_8hpp_source.html">Sme2CmeInfo.hpp</a>.</p>
+<div class="fragment"><div class="line"><a name="l00091"></a><span class="lineno">   91</span>&#160;{</div>
+<div class="line"><a name="l00092"></a><span class="lineno">   92</span>&#160;<span class="preprocessor">#if defined(__linux__) &amp;&amp; defined(__aarch64__) &amp;&amp; defined(HWCAP2_SME2)</span></div>
+<div class="line"><a name="l00093"></a><span class="lineno">   93</span>&#160;    <span class="keywordflow">if</span> (!(getauxval(AT_HWCAP2) &amp; HWCAP2_SME2)) { <span class="keywordflow">return</span> {}; }</div>
+<div class="line"><a name="l00094"></a><span class="lineno">   94</span>&#160;    std::ifstream present(<span class="stringliteral">&quot;/sys/devices/system/cpu/present&quot;</span>);</div>
+<div class="line"><a name="l00095"></a><span class="lineno">   95</span>&#160;    std::string line;</div>
+<div class="line"><a name="l00096"></a><span class="lineno">   96</span>&#160;    <span class="keywordflow">if</span> (!std::getline(present, line)) { <span class="keywordflow">return</span> {}; }</div>
+<div class="line"><a name="l00097"></a><span class="lineno">   97</span>&#160;    <span class="keyword">const</span> <span class="keyword">auto</span> cpus = <a class="code" href="namespacearmnn.html#a4dc2c6fcedc1fcf4e5fc4ce6b407e978">present_cpu_ids</a>(line);</div>
+<div class="line"><a name="l00098"></a><span class="lineno">   98</span>&#160;    <span class="keywordflow">if</span> (cpus.empty()) { <span class="keywordflow">return</span> {}; }</div>
+<div class="line"><a name="l00099"></a><span class="lineno">   99</span>&#160;    std::vector&lt;uint64_t&gt; values;</div>
+<div class="line"><a name="l00100"></a><span class="lineno">  100</span>&#160;    <span class="keywordflow">for</span> (<span class="keyword">const</span> uint32_t cpu : cpus)</div>
+<div class="line"><a name="l00101"></a><span class="lineno">  101</span>&#160;    {</div>
+<div class="line"><a name="l00102"></a><span class="lineno">  102</span>&#160;        <span class="comment">// Include present but offline PEs; Linux caches these ID registers.</span></div>
+<div class="line"><a name="l00103"></a><span class="lineno">  103</span>&#160;        std::ifstream file(<span class="stringliteral">&quot;/sys/devices/system/cpu/cpu&quot;</span> + std::to_string(cpu) +</div>
+<div class="line"><a name="l00104"></a><span class="lineno">  104</span>&#160;                           <span class="stringliteral">&quot;/regs/identification/smidr_el1&quot;</span>);</div>
+<div class="line"><a name="l00105"></a><span class="lineno">  105</span>&#160;        <span class="keywordflow">if</span> (!std::getline(file, line)) { <span class="keywordflow">return</span> {}; }</div>
+<div class="line"><a name="l00106"></a><span class="lineno">  106</span>&#160;        <span class="keywordflow">try</span></div>
+<div class="line"><a name="l00107"></a><span class="lineno">  107</span>&#160;        {</div>
+<div class="line"><a name="l00108"></a><span class="lineno">  108</span>&#160;            <span class="keywordtype">size_t</span> consumed = 0;</div>
+<div class="line"><a name="l00109"></a><span class="lineno">  109</span>&#160;            <span class="keyword">const</span> uint64_t smidr = std::stoull(line, &amp;consumed, 16);</div>
+<div class="line"><a name="l00110"></a><span class="lineno">  110</span>&#160;            <span class="keywordflow">while</span> (consumed &lt; line.size() &amp;&amp; std::isspace(<span class="keyword">static_cast&lt;</span><span class="keywordtype">unsigned</span> <span class="keywordtype">char</span><span class="keyword">&gt;</span>(line[consumed])))</div>
+<div class="line"><a name="l00111"></a><span class="lineno">  111</span>&#160;            { ++consumed; }</div>
+<div class="line"><a name="l00112"></a><span class="lineno">  112</span>&#160;            <span class="keywordflow">if</span> (consumed != line.size()) { <span class="keywordflow">return</span> {}; }</div>
+<div class="line"><a name="l00113"></a><span class="lineno">  113</span>&#160;            values.push_back(smidr);</div>
+<div class="line"><a name="l00114"></a><span class="lineno">  114</span>&#160;        }</div>
+<div class="line"><a name="l00115"></a><span class="lineno">  115</span>&#160;        <span class="keywordflow">catch</span> (<span class="keyword">const</span> std::exception&amp;) { <span class="keywordflow">return</span> {}; }</div>
+<div class="line"><a name="l00116"></a><span class="lineno">  116</span>&#160;    }</div>
+<div class="line"><a name="l00117"></a><span class="lineno">  117</span>&#160;    <span class="keywordflow">return</span> <a class="code" href="namespacearmnn.html#a182569343e2dcf906fd6b8e7ab9b6a6a">decode_sme2_cme_info</a>(values);</div>
+<div class="line"><a name="l00118"></a><span class="lineno">  118</span>&#160;<span class="preprocessor">#else</span></div>
+<div class="line"><a name="l00119"></a><span class="lineno">  119</span>&#160;    <span class="keywordflow">return</span> {};</div>
+<div class="line"><a name="l00120"></a><span class="lineno">  120</span>&#160;<span class="preprocessor">#endif</span></div>
+<div class="line"><a name="l00121"></a><span class="lineno">  121</span>&#160;}</div>
+<div class="ttc" id="anamespacearmnn_html_a182569343e2dcf906fd6b8e7ab9b6a6a"><div class="ttname"><a href="namespacearmnn.html#a182569343e2dcf906fd6b8e7ab9b6a6a">armnn::decode_sme2_cme_info</a></div><div class="ttdeci">Sme2CmeInfo decode_sme2_cme_info(const std::vector&lt; uint64_t &gt; &amp;values)</div><div class="ttdef"><b>Definition:</b> <a href="_sme2_cme_info_8hpp_source.html#l00028">Sme2CmeInfo.hpp:28</a></div></div>
+<div class="ttc" id="anamespacearmnn_html_a4dc2c6fcedc1fcf4e5fc4ce6b407e978"><div class="ttname"><a href="namespacearmnn.html#a4dc2c6fcedc1fcf4e5fc4ce6b407e978">armnn::present_cpu_ids</a></div><div class="ttdeci">std::vector&lt; uint32_t &gt; present_cpu_ids(const std::string &amp;text)</div><div class="ttdef"><b>Definition:</b> <a href="_sme2_cme_info_8hpp_source.html#l00056">Sme2CmeInfo.hpp:56</a></div></div>
+</div><!-- fragment -->
+<p class="reference">References <a class="el" href="_sme2_cme_info_8hpp_source.html#l00028">decode_sme2_cme_info()</a>, and <a class="el" href="_sme2_cme_info_8hpp_source.html#l00056">present_cpu_ids()</a>.</p>
+
+<p class="reference">Referenced by <a class="el" href="_sme2_shape_policy_8cpp_source.html#l00497">ApplySme2ShapePolicy()</a>.</p>
 
 </div>
 </div>
@@ -38038,7 +38189,7 @@ Variables</h2></td></tr>
 <div class="ttc" id="anamespacearmnn_html_a4d96b403c5f1fb044807f2a30df9acbb"><div class="ttname"><a href="namespacearmnn.html#a4d96b403c5f1fb044807f2a30df9acbb">armnn::IsTfLiteTurboModel</a></div><div class="ttdeci">bool IsTfLiteTurboModel(const Graph &amp;optGraph)</div><div class="ttdef"><b>Definition:</b> <a href="_network_8cpp_source.html#l01977">Network.cpp:1977</a></div></div>
 <div class="ttc" id="anamespacearmnn_html_a5b6893cda5b69359a4244c06054da18f"><div class="ttname"><a href="namespacearmnn.html#a5b6893cda5b69359a4244c06054da18f">armnn::ModelOptions</a></div><div class="ttdeci">std::vector&lt; BackendOptions &gt; ModelOptions</div><div class="ttdef"><b>Definition:</b> <a href="_backend_options_8hpp_source.html#l00018">BackendOptions.hpp:18</a></div></div>
 <div class="ttc" id="anamespacearmnn_html_a674efcf6cbdb9e831d653ff0e821fb38"><div class="ttname"><a href="namespacearmnn.html#a674efcf6cbdb9e831d653ff0e821fb38">armnn::IOptimizedNetworkPtr</a></div><div class="ttdeci">std::unique_ptr&lt; IOptimizedNetwork, void(*)(IOptimizedNetwork *network)&gt; IOptimizedNetworkPtr</div><div class="ttdef"><b>Definition:</b> <a href="_i_network_8hpp_source.html#l00340">INetwork.hpp:340</a></div></div>
-<div class="ttc" id="anamespacearmnn_html_a80b768ab24852c29e9a638a11ce77ab2"><div class="ttname"><a href="namespacearmnn.html#a80b768ab24852c29e9a638a11ce77ab2">armnn::ApplySme2ShapePolicy</a></div><div class="ttdeci">void ApplySme2ShapePolicy(const Graph &amp;graph, bool reduceFp32ToFp16, ModelOptions &amp;modelOptions)</div><div class="ttdef"><b>Definition:</b> <a href="_sme2_shape_policy_8cpp_source.html#l00439">Sme2ShapePolicy.cpp:439</a></div></div>
+<div class="ttc" id="anamespacearmnn_html_a80b768ab24852c29e9a638a11ce77ab2"><div class="ttname"><a href="namespacearmnn.html#a80b768ab24852c29e9a638a11ce77ab2">armnn::ApplySme2ShapePolicy</a></div><div class="ttdeci">void ApplySme2ShapePolicy(const Graph &amp;graph, bool reduceFp32ToFp16, ModelOptions &amp;modelOptions)</div><div class="ttdef"><b>Definition:</b> <a href="_sme2_shape_policy_8cpp_source.html#l00497">Sme2ShapePolicy.cpp:497</a></div></div>
 <div class="ttc" id="anamespacearmnn_html_a8e5cc10f1c8b53caf799b1921874d580"><div class="ttname"><a href="namespacearmnn.html#a8e5cc10f1c8b53caf799b1921874d580">armnn::CheckFastMathSupport</a></div><div class="ttdeci">bool CheckFastMathSupport(const std::vector&lt; BackendId &gt; &amp;availablePreferredBackends, const ModelOptions &amp;modelOptions)</div><div class="ttdef"><b>Definition:</b> <a href="_network_8cpp_source.html#l01949">Network.cpp:1949</a></div></div>
 <div class="ttc" id="anamespacearmnn_html_aa52ce4f1fab044ad0c73f9613e2ef6ce"><div class="ttname"><a href="namespacearmnn.html#aa52ce4f1fab044ad0c73f9613e2ef6ce">armnn::CheckFp16Support</a></div><div class="ttdeci">bool CheckFp16Support(BackendsMap &amp;backends, const std::vector&lt; BackendId &gt; &amp;availablePreferredBackends)</div><div class="ttdef"><b>Definition:</b> <a href="_network_8cpp_source.html#l01046">Network.cpp:1046</a></div></div>
 <div class="ttc" id="anamespacearmnn_html_ac39f2b15d34d3e2fc74d586fc3e26231"><div class="ttname"><a href="namespacearmnn.html#ac39f2b15d34d3e2fc74d586fc3e26231">armnn::ApplyBackendOptimizations</a></div><div class="ttdeci">OptimizationResult ApplyBackendOptimizations(OptimizedNetworkImpl *optNetObjPtr, BackendSettings &amp;backendSettings, BackendsMap &amp;backends, const ModelOptions &amp;modelOptions, Optional&lt; std::vector&lt; std::string &gt; &amp; &gt; errMessages)</div><div class="ttdef"><b>Definition:</b> <a href="_network_8cpp_source.html#l01373">Network.cpp:1373</a></div></div>
@@ -39397,6 +39548,68 @@ Variables</h2></td></tr>
 <div class="line"><a name="l00031"></a><span class="lineno">   31</span>&#160;}</div>
 </div><!-- fragment -->
 <p class="reference">References <a class="el" href="_tensor_8hpp_source.html#l00193">TensorInfo::GetShape()</a>, and <a class="el" href="_broadcast_8hpp_source.html#l00026">BroadcastLoop::Unroll()</a>.</p>
+
+</div>
+</div>
+<a id="a4dc2c6fcedc1fcf4e5fc4ce6b407e978"></a>
+<h2 class="memtitle"><span class="permalink"><a href="#a4dc2c6fcedc1fcf4e5fc4ce6b407e978">&#9670;&nbsp;</a></span>present_cpu_ids()</h2>
+
+<div class="memitem">
+<div class="memproto">
+<table class="mlabels">
+  <tr>
+  <td class="mlabels-left">
+      <table class="memname">
+        <tr>
+          <td class="memname">std::vector&lt;uint32_t&gt; armnn::present_cpu_ids </td>
+          <td>(</td>
+          <td class="paramtype">const std::string &amp;&#160;</td>
+          <td class="paramname"><em>text</em></td><td>)</td>
+          <td></td>
+        </tr>
+      </table>
+  </td>
+  <td class="mlabels-right">
+<span class="mlabels"><span class="mlabel">inline</span></span>  </td>
+  </tr>
+</table>
+</div><div class="memdoc">
+
+<p class="definition">Definition at line <a class="el" href="_sme2_cme_info_8hpp_source.html#l00056">56</a> of file <a class="el" href="_sme2_cme_info_8hpp_source.html">Sme2CmeInfo.hpp</a>.</p>
+<div class="fragment"><div class="line"><a name="l00057"></a><span class="lineno">   57</span>&#160;{</div>
+<div class="line"><a name="l00058"></a><span class="lineno">   58</span>&#160;    std::vector&lt;uint32_t&gt; cpus;</div>
+<div class="line"><a name="l00059"></a><span class="lineno">   59</span>&#160;    <span class="keywordtype">size_t</span> start = 0;</div>
+<div class="line"><a name="l00060"></a><span class="lineno">   60</span>&#160;    <span class="keyword">auto</span> number = [](<span class="keyword">const</span> std::string&amp; value) -&gt; uint32_t</div>
+<div class="line"><a name="l00061"></a><span class="lineno">   61</span>&#160;    {</div>
+<div class="line"><a name="l00062"></a><span class="lineno">   62</span>&#160;        <span class="keywordflow">if</span> (value.empty() || !std::all_of(value.begin(), value.end(), [](<span class="keywordtype">unsigned</span> <span class="keywordtype">char</span> c)</div>
+<div class="line"><a name="l00063"></a><span class="lineno">   63</span>&#160;            { return std::isdigit(c); })) { <span class="keywordflow">throw</span> std::invalid_argument(<span class="stringliteral">&quot;CPU number&quot;</span>); }</div>
+<div class="line"><a name="l00064"></a><span class="lineno">   64</span>&#160;        <span class="keyword">const</span> <span class="keywordtype">unsigned</span> <span class="keywordtype">long</span> parsed = std::stoul(value);</div>
+<div class="line"><a name="l00065"></a><span class="lineno">   65</span>&#160;        <span class="keywordflow">if</span> (parsed &gt; 65535UL) { <span class="keywordflow">throw</span> std::out_of_range(<span class="stringliteral">&quot;CPU number&quot;</span>); }</div>
+<div class="line"><a name="l00066"></a><span class="lineno">   66</span>&#160;        <span class="keywordflow">return</span> <span class="keyword">static_cast&lt;</span>uint32_t<span class="keyword">&gt;</span>(parsed);</div>
+<div class="line"><a name="l00067"></a><span class="lineno">   67</span>&#160;    };</div>
+<div class="line"><a name="l00068"></a><span class="lineno">   68</span>&#160;    <span class="keywordflow">try</span></div>
+<div class="line"><a name="l00069"></a><span class="lineno">   69</span>&#160;    {</div>
+<div class="line"><a name="l00070"></a><span class="lineno">   70</span>&#160;        <span class="keywordflow">while</span> (start &lt; text.size())</div>
+<div class="line"><a name="l00071"></a><span class="lineno">   71</span>&#160;        {</div>
+<div class="line"><a name="l00072"></a><span class="lineno">   72</span>&#160;            <span class="keyword">const</span> <span class="keywordtype">size_t</span> comma = text.find(<span class="charliteral">&#39;,&#39;</span>, start);</div>
+<div class="line"><a name="l00073"></a><span class="lineno">   73</span>&#160;            <span class="keyword">const</span> std::string token = text.substr(start, comma == std::string::npos ? comma : comma - start);</div>
+<div class="line"><a name="l00074"></a><span class="lineno">   74</span>&#160;            <span class="keyword">const</span> <span class="keywordtype">size_t</span> dash = token.find(<span class="charliteral">&#39;-&#39;</span>);</div>
+<div class="line"><a name="l00075"></a><span class="lineno">   75</span>&#160;            <span class="keyword">const</span> uint32_t first = number(token.substr(0, dash));</div>
+<div class="line"><a name="l00076"></a><span class="lineno">   76</span>&#160;            <span class="keyword">const</span> uint32_t last = dash == std::string::npos ? first : number(token.substr(dash + 1));</div>
+<div class="line"><a name="l00077"></a><span class="lineno">   77</span>&#160;            <span class="keywordflow">if</span> (last &lt; first) { <span class="keywordflow">return</span> {}; }</div>
+<div class="line"><a name="l00078"></a><span class="lineno">   78</span>&#160;            <span class="keywordflow">for</span> (uint32_t cpu = first; cpu &lt;= last; ++cpu) { cpus.push_back(cpu); }</div>
+<div class="line"><a name="l00079"></a><span class="lineno">   79</span>&#160;            <span class="keywordflow">if</span> (comma == std::string::npos) { <span class="keywordflow">break</span>; }</div>
+<div class="line"><a name="l00080"></a><span class="lineno">   80</span>&#160;            start = comma + 1;</div>
+<div class="line"><a name="l00081"></a><span class="lineno">   81</span>&#160;            <span class="keywordflow">if</span> (start == text.size()) { <span class="keywordflow">return</span> {}; }</div>
+<div class="line"><a name="l00082"></a><span class="lineno">   82</span>&#160;        }</div>
+<div class="line"><a name="l00083"></a><span class="lineno">   83</span>&#160;    }</div>
+<div class="line"><a name="l00084"></a><span class="lineno">   84</span>&#160;    <span class="keywordflow">catch</span> (<span class="keyword">const</span> std::exception&amp;) { <span class="keywordflow">return</span> {}; }</div>
+<div class="line"><a name="l00085"></a><span class="lineno">   85</span>&#160;    std::sort(cpus.begin(), cpus.end());</div>
+<div class="line"><a name="l00086"></a><span class="lineno">   86</span>&#160;    cpus.erase(std::unique(cpus.begin(), cpus.end()), cpus.end());</div>
+<div class="line"><a name="l00087"></a><span class="lineno">   87</span>&#160;    <span class="keywordflow">return</span> cpus;</div>
+<div class="line"><a name="l00088"></a><span class="lineno">   88</span>&#160;}</div>
+</div><!-- fragment -->
+<p class="reference">Referenced by <a class="el" href="_sme2_cme_info_8hpp_source.html#l00090">detect_num_smcus()</a>.</p>
 
 </div>
 </div>
@@ -44748,7 +44961,7 @@ Variables</h2></td></tr>
 <div id="nav-path" class="navpath"><!-- id is needed for treeview function! -->
   <ul>
     <li class="navelem"><a class="el" href="namespacearmnn.html">armnn</a></li>
-    <li class="footer">Generated on Mon Jul 6 2026 14:59:48 for Arm NN by <a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.1 </li>
+    <li class="footer">Generated on Thu Dec 3 2026 18:20:48 for Arm NN by <a href="https://www.doxygen.org/index.html"><img class="footer" src="doxygen.svg" width="104" height="31" alt="doxygen"/></a> 1.9.1 </li>
   </ul>
 </div>
 </body>

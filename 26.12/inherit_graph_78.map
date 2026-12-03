@@ -1,0 +1,136 @@
+<map id="Graphical Class Hierarchy" name="Graphical Class Hierarchy">
+<area shape="rect" id="node1" href="$classarmnn_1_1_i_connectable_layer.html" title="Interface for a layer that is connectable to other layers via InputSlots and OutputSlots." alt="" coords="5,2398,148,2425"/>
+<area shape="rect" id="node2" href="$classarmnn_1_1_layer.html" title=" " alt="" coords="196,2398,255,2425"/>
+<area shape="rect" id="node3" href="$classarmnn_1_1_layer_with_parameters.html" title=" " alt="" coords="357,5,531,47"/>
+<area shape="rect" id="node5" href="$classarmnn_1_1_layer_with_parameters.html" title=" " alt="" coords="329,71,559,112"/>
+<area shape="rect" id="node7" href="$classarmnn_1_1_layer_with_parameters.html" title=" " alt="" coords="361,136,527,177"/>
+<area shape="rect" id="node9" href="$classarmnn_1_1_layer_with_parameters.html" title=" " alt="" coords="343,201,545,243"/>
+<area shape="rect" id="node11" href="$classarmnn_1_1_layer_with_parameters.html" title=" " alt="" coords="363,267,525,308"/>
+<area shape="rect" id="node14" href="$classarmnn_1_1_layer_with_parameters.html" title=" " alt="" coords="346,332,542,373"/>
+<area shape="rect" id="node16" href="$classarmnn_1_1_layer_with_parameters.html" title=" " alt="" coords="335,397,553,439"/>
+<area shape="rect" id="node18" href="$classarmnn_1_1_layer_with_parameters.html" title=" " alt="" coords="331,463,557,504"/>
+<area shape="rect" id="node20" href="$classarmnn_1_1_layer_with_parameters.html" title=" " alt="" coords="357,528,531,569"/>
+<area shape="rect" id="node22" href="$classarmnn_1_1_layer_with_parameters.html" title=" " alt="" coords="331,593,557,635"/>
+<area shape="rect" id="node24" href="$classarmnn_1_1_layer_with_parameters.html" title=" " alt="" coords="339,659,549,700"/>
+<area shape="rect" id="node26" href="$classarmnn_1_1_layer_with_parameters.html" title=" " alt="" coords="357,724,531,765"/>
+<area shape="rect" id="node28" href="$classarmnn_1_1_layer_with_parameters.html" title=" " alt="" coords="363,789,525,831"/>
+<area shape="rect" id="node30" href="$classarmnn_1_1_layer_with_parameters.html" title=" " alt="" coords="323,855,565,896"/>
+<area shape="rect" id="node32" href="$classarmnn_1_1_layer_with_parameters.html" title=" " alt="" coords="339,920,549,961"/>
+<area shape="rect" id="node34" href="$classarmnn_1_1_layer_with_parameters.html" title=" " alt="" coords="361,985,527,1027"/>
+<area shape="rect" id="node36" href="$classarmnn_1_1_layer_with_parameters.html" title=" " alt="" coords="360,1051,528,1092"/>
+<area shape="rect" id="node38" href="$classarmnn_1_1_layer_with_parameters.html" title=" " alt="" coords="363,1116,525,1157"/>
+<area shape="rect" id="node40" href="$classarmnn_1_1_layer_with_parameters.html" title=" " alt="" coords="353,1181,535,1223"/>
+<area shape="rect" id="node42" href="$classarmnn_1_1_layer_with_parameters.html" title=" " alt="" coords="337,1247,551,1288"/>
+<area shape="rect" id="node44" href="$classarmnn_1_1_layer_with_parameters.html" title=" " alt="" coords="351,1312,537,1353"/>
+<area shape="rect" id="node46" href="$classarmnn_1_1_layer_with_parameters.html" title=" " alt="" coords="352,1377,536,1419"/>
+<area shape="rect" id="node48" href="$classarmnn_1_1_layer_with_parameters.html" title=" " alt="" coords="363,1443,525,1484"/>
+<area shape="rect" id="node50" href="$classarmnn_1_1_layer_with_parameters.html" title=" " alt="" coords="363,1508,525,1549"/>
+<area shape="rect" id="node52" href="$classarmnn_1_1_layer_with_parameters.html" title=" " alt="" coords="311,1573,577,1615"/>
+<area shape="rect" id="node54" href="$classarmnn_1_1_layer_with_parameters.html" title=" " alt="" coords="345,1639,543,1680"/>
+<area shape="rect" id="node56" href="$classarmnn_1_1_layer_with_parameters.html" title=" " alt="" coords="305,1704,583,1745"/>
+<area shape="rect" id="node58" href="$classarmnn_1_1_layer_with_parameters.html" title=" " alt="" coords="363,1769,525,1811"/>
+<area shape="rect" id="node60" href="$classarmnn_1_1_layer_with_parameters.html" title=" " alt="" coords="345,1835,543,1876"/>
+<area shape="rect" id="node62" href="$classarmnn_1_1_layer_with_parameters.html" title=" " alt="" coords="320,1900,568,1941"/>
+<area shape="rect" id="node64" href="$classarmnn_1_1_layer_with_parameters.html" title=" " alt="" coords="341,1965,547,2007"/>
+<area shape="rect" id="node66" href="$classarmnn_1_1_layer_with_parameters.html" title=" " alt="" coords="363,2031,525,2072"/>
+<area shape="rect" id="node68" href="$classarmnn_1_1_layer_with_parameters.html" title=" " alt="" coords="347,2096,541,2137"/>
+<area shape="rect" id="node70" href="$classarmnn_1_1_layer_with_parameters.html" title=" " alt="" coords="341,2161,547,2203"/>
+<area shape="rect" id="node72" href="$classarmnn_1_1_layer_with_parameters.html" title=" " alt="" coords="314,2227,574,2268"/>
+<area shape="rect" id="node74" href="$classarmnn_1_1_layer_with_parameters.html" title=" " alt="" coords="363,2292,525,2333"/>
+<area shape="rect" id="node76" href="$classarmnn_1_1_layer_with_parameters.html" title=" " alt="" coords="331,2357,557,2399"/>
+<area shape="rect" id="node78" href="$classarmnn_1_1_layer_with_parameters.html" title=" " alt="" coords="337,2423,551,2464"/>
+<area shape="rect" id="node80" href="$classarmnn_1_1_layer_with_parameters.html" title=" " alt="" coords="363,2488,525,2529"/>
+<area shape="rect" id="node82" href="$classarmnn_1_1_layer_with_parameters.html" title=" " alt="" coords="363,2553,525,2595"/>
+<area shape="rect" id="node84" href="$classarmnn_1_1_layer_with_parameters.html" title=" " alt="" coords="339,2619,549,2660"/>
+<area shape="rect" id="node86" href="$classarmnn_1_1_layer_with_parameters.html" title=" " alt="" coords="363,2684,525,2725"/>
+<area shape="rect" id="node88" href="$classarmnn_1_1_layer_with_parameters.html" title=" " alt="" coords="303,2749,585,2791"/>
+<area shape="rect" id="node90" href="$classarmnn_1_1_layer_with_parameters.html" title=" " alt="" coords="335,2815,553,2856"/>
+<area shape="rect" id="node92" href="$classarmnn_1_1_layer_with_parameters.html" title=" " alt="" coords="346,2880,542,2921"/>
+<area shape="rect" id="node94" href="$classarmnn_1_1_layer_with_parameters.html" title=" " alt="" coords="353,2945,535,2987"/>
+<area shape="rect" id="node96" href="$classarmnn_1_1_layer_with_parameters.html" title=" " alt="" coords="363,3011,525,3052"/>
+<area shape="rect" id="node98" href="$classarmnn_1_1_layer_with_parameters.html" title=" " alt="" coords="353,3076,535,3117"/>
+<area shape="rect" id="node100" href="$classarmnn_1_1_layer_with_parameters.html" title=" " alt="" coords="321,3141,567,3183"/>
+<area shape="rect" id="node102" href="$classarmnn_1_1_abs_layer.html" title=" " alt="" coords="403,3207,485,3234"/>
+<area shape="rect" id="node103" href="$classarmnn_1_1_bindable_layer.html" title=" " alt="" coords="387,3258,501,3285"/>
+<area shape="rect" id="node106" href="$classarmnn_1_1_cast_layer.html" title="This layer represents a cast operation." alt="" coords="401,3309,487,3335"/>
+<area shape="rect" id="node107" href="$classarmnn_1_1_constant_layer.html" title="A layer that the constant data can be bound to." alt="" coords="386,3359,502,3386"/>
+<area shape="rect" id="node108" href="$classarmnn_1_1_convert_fp16_to_fp32_layer.html" title="This layer converts data type Float 16 to Float 32." alt="" coords="351,3410,537,3437"/>
+<area shape="rect" id="node109" href="$classarmnn_1_1_convert_fp32_to_fp16_layer.html" title="This layer converts data type Float 32 to Float 16." alt="" coords="351,3461,537,3487"/>
+<area shape="rect" id="node110" href="$classarmnn_1_1_debug_layer.html" title="This layer visualizes the data flowing through the network." alt="" coords="394,3511,494,3538"/>
+<area shape="rect" id="node111" href="$classarmnn_1_1_dequantize_layer.html" title="This layer dequantizes the input tensor." alt="" coords="378,3562,510,3589"/>
+<area shape="rect" id="node112" href="$classarmnn_1_1_elementwise_base_layer.html" title="NOTE: this is an abstract class to encapsulate the element wise operations, it does not implement: st..." alt="" coords="357,3613,531,3639"/>
+<area shape="rect" id="node119" href="$classarmnn_1_1_floor_layer.html" title="This layer represents a floor operation." alt="" coords="399,3663,489,3690"/>
+<area shape="rect" id="node120" href="$classarmnn_1_1_gather_nd_layer.html" title="This layer represents a GatherNd operator." alt="" coords="384,3714,504,3741"/>
+<area shape="rect" id="node121" href="$classarmnn_1_1_layer_with_parameters.html" title=" " alt="" coords="363,3765,525,3807"/>
+<area shape="rect" id="node122" href="$classarmnn_1_1_map_layer.html" title="This layer represents a memory copy operation." alt="" coords="401,3831,487,3858"/>
+<area shape="rect" id="node123" href="$classarmnn_1_1_mem_copy_layer.html" title="This layer represents a memory copy operation." alt="" coords="382,3882,506,3909"/>
+<area shape="rect" id="node124" href="$classarmnn_1_1_mem_import_layer.html" title="This layer represents a memory import operation." alt="" coords="377,3933,511,3959"/>
+<area shape="rect" id="node125" href="$classarmnn_1_1_merge_layer.html" title="This layer dequantizes the input tensor." alt="" coords="395,3983,493,4010"/>
+<area shape="rect" id="node126" href="$classarmnn_1_1_prelu_layer.html" title=" " alt="" coords="399,4034,489,4061"/>
+<area shape="rect" id="node127" href="$classarmnn_1_1_quantize_layer.html" title=" " alt="" coords="386,4085,502,4111"/>
+<area shape="rect" id="node128" href="$classarmnn_1_1_quantized_lstm_layer.html" title="This layer represents a QuantizedLstm operation." alt="" coords="366,4135,522,4162"/>
+<area shape="rect" id="node129" href="$classarmnn_1_1_rank_layer.html" title=" " alt="" coords="399,4186,489,4213"/>
+<area shape="rect" id="node130" href="$classarmnn_1_1_reverse_v2_layer.html" title="This layer represents a ReverseV2 operation." alt="" coords="380,4237,508,4263"/>
+<area shape="rect" id="node131" href="$classarmnn_1_1_rsqrt_layer.html" title=" " alt="" coords="398,4287,490,4314"/>
+<area shape="rect" id="node132" href="$classarmnn_1_1_shape_layer.html" title=" " alt="" coords="395,4338,493,4365"/>
+<area shape="rect" id="node133" href="$classarmnn_1_1_switch_layer.html" title="This layer calculates both true and false outputs for input." alt="" coords="393,4389,495,4415"/>
+<area shape="rect" id="node134" href="$classarmnn_1_1_unmap_layer.html" title="This layer represents a memory copy operation." alt="" coords="391,4439,497,4466"/>
+<area shape="rect" id="node4" href="$classarmnn_1_1_softmax_layer.html" title="This layer represents a softmax operation." alt="" coords="688,13,800,39"/>
+<area shape="rect" id="node6" href="$classarmnn_1_1_fake_quantization_layer.html" title="This layer represents a fake quantization operation." alt="" coords="659,78,829,105"/>
+<area shape="rect" id="node8" href="$classarmnn_1_1_reduce_layer.html" title="This layer represents a reduction operation." alt="" coords="691,139,797,166"/>
+<area shape="rect" id="node10" href="$classarmnn_1_1_pre_compiled_layer.html" title=" " alt="" coords="673,190,815,217"/>
+<area shape="rect" id="node12" href="$classarmnn_1_1_lstm_layer.html" title="This layer represents a LSTM operation." alt="" coords="699,241,789,267"/>
+<area shape="rect" id="node13" href="$classarmnn_1_1_unidirectional_sequence_lstm_layer.html" title="This layer represents a LSTM operation." alt="" coords="640,292,848,333"/>
+<area shape="rect" id="node15" href="$classarmnn_1_1_log_softmax_layer.html" title="This layer represents a log softmax operation." alt="" coords="677,358,811,385"/>
+<area shape="rect" id="node17" href="$classarmnn_1_1_channel_shuffle_layer.html" title=" " alt="" coords="666,409,822,435"/>
+<area shape="rect" id="node19" href="$classarmnn_1_1_space_to_batch_nd_layer.html" title="This layer represents a SpaceToBatchNd operation." alt="" coords="661,470,827,497"/>
+<area shape="rect" id="node21" href="$classarmnn_1_1_permute_layer.html" title="This layer represents a permutation operation." alt="" coords="687,535,801,562"/>
+<area shape="rect" id="node23" href="$classarmnn_1_1_batch_to_space_nd_layer.html" title="This layer represents a BatchToSpaceNd operation." alt="" coords="661,601,827,627"/>
+<area shape="rect" id="node25" href="$classarmnn_1_1_space_to_depth_layer.html" title="This layer represents a SpaceToDepth operation." alt="" coords="669,666,819,693"/>
+<area shape="rect" id="node27" href="$classarmnn_1_1_reshape_layer.html" title="This layer represents a reshape operation." alt="" coords="687,731,801,758"/>
+<area shape="rect" id="node29" href="$classarmnn_1_1_gather_layer.html" title="This layer represents a Gather operator." alt="" coords="693,797,795,823"/>
+<area shape="rect" id="node31" href="$classarmnn_1_1_elementwise_unary_layer.html" title="This layer represents a elementwiseUnary operation." alt="" coords="653,862,835,889"/>
+<area shape="rect" id="node33" href="$classarmnn_1_1_depth_to_space_layer.html" title="This layer represents a DepthToSpace operation." alt="" coords="669,927,819,954"/>
+<area shape="rect" id="node35" href="$classarmnn_1_1_concat_layer.html" title="This layer represents a merge operation." alt="" coords="693,993,795,1019"/>
+<area shape="rect" id="node37" href="$classarmnn_1_1_stand_in_layer.html" title="This layer represents an unknown operation in the input graph." alt="" coords="691,1058,797,1085"/>
+<area shape="rect" id="node39" href="$classarmnn_1_1_splitter_layer.html" title="This layer represents a split operation." alt="" coords="691,1123,797,1150"/>
+<area shape="rect" id="node41" href="$classarmnn_1_1_pooling2d_layer.html" title="This layer represents a pooling 2d operation." alt="" coords="683,1189,805,1215"/>
+<area shape="rect" id="node43" href="$classarmnn_1_1_convolution2d_layer.html" title="This layer represents a convolution 2d operation." alt="" coords="668,1254,820,1281"/>
+<area shape="rect" id="node45" href="$classarmnn_1_1_activation_layer.html" title="This layer represents an activation operation with the specified activation function." alt="" coords="682,1319,806,1346"/>
+<area shape="rect" id="node47" href="$classarmnn_1_1_transpose_layer.html" title="This layer represents a transpose operation." alt="" coords="683,1385,805,1411"/>
+<area shape="rect" id="node49" href="$classarmnn_1_1_stack_layer.html" title="This layer represents a stack operation." alt="" coords="697,1450,791,1477"/>
+<area shape="rect" id="node51" href="$classarmnn_1_1_mean_layer.html" title="This layer represents a mean operation." alt="" coords="697,1515,791,1542"/>
+<area shape="rect" id="node53" href="$classarmnn_1_1_instance_normalization_layer.html" title="This layer represents an instance normalization operation." alt="" coords="641,1581,847,1607"/>
+<area shape="rect" id="node55" href="$classarmnn_1_1_comparison_layer.html" title="This layer represents a comparison operation." alt="" coords="676,1646,812,1673"/>
+<area shape="rect" id="node57" href="$classarmnn_1_1_transpose_convolution2d_layer.html" title="This layer represents a 2D transpose convolution operation." alt="" coords="635,1711,853,1738"/>
+<area shape="rect" id="node59" href="$classarmnn_1_1_fused_layer.html" title=" " alt="" coords="696,1777,792,1803"/>
+<area shape="rect" id="node61" href="$classarmnn_1_1_broadcast_to_layer.html" title=" " alt="" coords="675,1842,813,1869"/>
+<area shape="rect" id="node63" href="$classarmnn_1_1_batch_normalization_layer.html" title="This layer represents a batch normalization operation." alt="" coords="651,1907,837,1934"/>
+<area shape="rect" id="node65" href="$classarmnn_1_1_batch_mat_mul_layer.html" title=" " alt="" coords="672,1973,816,1999"/>
+<area shape="rect" id="node67" href="$classarmnn_1_1_tile_layer.html" title=" " alt="" coords="703,2038,785,2065"/>
+<area shape="rect" id="node69" href="$classarmnn_1_1_arg_min_max_layer.html" title="This layer represents a ArgMinMax operation." alt="" coords="678,2103,810,2130"/>
+<area shape="rect" id="node71" href="$classarmnn_1_1_logical_binary_layer.html" title="This layer represents a Logical Binary operation." alt="" coords="671,2169,817,2195"/>
+<area shape="rect" id="node73" href="$classarmnn_1_1_detection_post_process_layer.html" title="This layer represents a detection postprocess operator." alt="" coords="645,2234,843,2261"/>
+<area shape="rect" id="node75" href="$classarmnn_1_1_pad_layer.html" title="This layer represents a pad operation." alt="" coords="703,2299,785,2326"/>
+<area shape="rect" id="node77" href="$classarmnn_1_1_l2_normalization_layer.html" title="This layer represents a L2 normalization operation." alt="" coords="661,2365,827,2391"/>
+<area shape="rect" id="node79" href="$classarmnn_1_1_convolution3d_layer.html" title="This layer represents a convolution 3d operation." alt="" coords="668,2430,820,2457"/>
+<area shape="rect" id="node81" href="$classarmnn_1_1_slice_layer.html" title=" " alt="" coords="699,2495,789,2522"/>
+<area shape="rect" id="node83" href="$classarmnn_1_1_q_lstm_layer.html" title="This layer represents a QLstm operation." alt="" coords="694,2561,794,2587"/>
+<area shape="rect" id="node85" href="$classarmnn_1_1_normalization_layer.html" title="This layer represents a normalization operation." alt="" coords="669,2626,819,2653"/>
+<area shape="rect" id="node87" href="$classarmnn_1_1_fill_layer.html" title="This layer represents a fill operation." alt="" coords="705,2691,783,2718"/>
+<area shape="rect" id="node89" href="$classarmnn_1_1_depthwise_convolution2d_layer.html" title="This layer represents a depthwise convolution 2d operation." alt="" coords="633,2757,855,2783"/>
+<area shape="rect" id="node91" href="$classarmnn_1_1_fully_connected_layer.html" title="This layer represents a fully connected operation." alt="" coords="665,2822,823,2849"/>
+<area shape="rect" id="node93" href="$classarmnn_1_1_strided_slice_layer.html" title="This layer represents a strided slice operation." alt="" coords="677,2887,811,2914"/>
+<area shape="rect" id="node95" href="$classarmnn_1_1_scatter_nd_layer.html" title="This layer represents a ScatterNd operator." alt="" coords="683,2953,805,2979"/>
+<area shape="rect" id="node97" href="$classarmnn_1_1_resize_layer.html" title="This layer represents a resize operation." alt="" coords="693,3018,795,3045"/>
+<area shape="rect" id="node99" href="$classarmnn_1_1_pooling3d_layer.html" title="This layer represents a pooling 3d operation." alt="" coords="683,3083,805,3110"/>
+<area shape="rect" id="node101" href="$classarmnn_1_1_elementwise_binary_layer.html" title="This layer represents a elementwiseBinary operation." alt="" coords="652,3149,836,3175"/>
+<area shape="rect" id="node104" href="$classarmnn_1_1_input_layer.html" title="A layer user&#45;provided data can be bound to (e.g. inputs, outputs)." alt="" coords="699,3233,789,3259"/>
+<area shape="rect" id="node105" href="$classarmnn_1_1_output_layer.html" title="A layer user&#45;provided data can be bound to (e.g. inputs, outputs)." alt="" coords="693,3283,795,3310"/>
+<area shape="rect" id="node113" href="$classarmnn_1_1_addition_layer.html" title="This layer represents an addition operation." alt="" coords="688,3486,800,3513"/>
+<area shape="rect" id="node114" href="$classarmnn_1_1_division_layer.html" title="This layer represents a division operation." alt="" coords="689,3537,799,3563"/>
+<area shape="rect" id="node115" href="$classarmnn_1_1_maximum_layer.html" title="This layer represents a maximum operation." alt="" coords="682,3587,806,3614"/>
+<area shape="rect" id="node116" href="$classarmnn_1_1_minimum_layer.html" title="This layer represents a minimum operation." alt="" coords="684,3638,804,3665"/>
+<area shape="rect" id="node117" href="$classarmnn_1_1_multiplication_layer.html" title="This layer represents a multiplication operation." alt="" coords="671,3689,817,3715"/>
+<area shape="rect" id="node118" href="$classarmnn_1_1_subtraction_layer.html" title="This layer represents a subtraction operation." alt="" coords="678,3739,810,3766"/>
+</map>

@@ -151,30 +151,30 @@
 <path fill="none" stroke="midnightblue" d="M282.33,-190.5C305,-190.5 329.84,-190.5 352.63,-190.5"/>
 <polygon fill="midnightblue" stroke="midnightblue" points="282.09,-187 272.09,-190.5 282.09,-194 282.09,-187"/>
 </g>
-<!-- Node1285 -->
+<!-- Node1286 -->
 <g id="node10" class="node">
-<title>Node1285</title>
+<title>Node1286</title>
 <g id="a_node10"><a xlink:title=" ">
 <polygon fill="white" stroke="#bfbfbf" points="10,-208 10,-227 70,-227 70,-208 10,-208"/>
 <text text-anchor="middle" x="40" y="-215" font-family="Helvetica,sans-Serif" font-size="10.00">Wrapped</text>
 </a>
 </g>
 </g>
-<!-- Node1285&#45;&gt;Node5 -->
+<!-- Node1286&#45;&gt;Node5 -->
 <g id="edge13" class="edge">
-<title>Node1285&#45;&gt;Node5</title>
+<title>Node1286&#45;&gt;Node5</title>
 <path fill="none" stroke="midnightblue" d="M80.18,-210.99C97.21,-208.16 117.65,-204.76 136.94,-201.56"/>
 <polygon fill="midnightblue" stroke="midnightblue" points="79.34,-207.58 70.05,-212.67 80.49,-214.49 79.34,-207.58"/>
 </g>
-<!-- Node1285&#45;&gt;Node7 -->
+<!-- Node1286&#45;&gt;Node7 -->
 <g id="edge14" class="edge">
-<title>Node1285&#45;&gt;Node7</title>
+<title>Node1286&#45;&gt;Node7</title>
 <path fill="none" stroke="midnightblue" d="M60.62,-201.12C75.13,-189.72 95.79,-174.94 116,-165.5 124.85,-161.37 134.54,-157.83 144.16,-154.84"/>
 <polygon fill="midnightblue" stroke="midnightblue" points="58.04,-198.7 52.44,-207.7 62.43,-204.16 58.04,-198.7"/>
 </g>
-<!-- Node1286 -->
+<!-- Node1287 -->
 <g id="node11" class="node">
-<title>Node1286</title>
+<title>Node1287</title>
 <g id="a_node11"><a xlink:href="classarmnn_1_1_optimize_for_connection_impl.html" target="_top" xlink:title="Wrapper Optimization class that calls Wrapped::Run for every connection BaseType &#45;&gt; ChildType.">
 <polygon fill="white" stroke="black" points="128.5,-225 128.5,-266 280.5,-266 280.5,-225 128.5,-225"/>
 <text text-anchor="start" x="136.5" y="-254" font-family="Helvetica,sans-Serif" font-size="10.00">OptimizeForConnectionImpl</text>
@@ -183,15 +183,15 @@
 </a>
 </g>
 </g>
-<!-- Node1285&#45;&gt;Node1286 -->
+<!-- Node1286&#45;&gt;Node1287 -->
 <g id="edge9" class="edge">
-<title>Node1285&#45;&gt;Node1286</title>
+<title>Node1286&#45;&gt;Node1287</title>
 <path fill="none" stroke="midnightblue" d="M80.15,-224.25C94.66,-226.75 111.66,-229.68 128.32,-232.55"/>
 <polygon fill="midnightblue" stroke="midnightblue" points="80.5,-220.75 70.05,-222.51 79.31,-227.65 80.5,-220.75"/>
 </g>
-<!-- Node1287 -->
+<!-- Node1288 -->
 <g id="node12" class="node">
-<title>Node1287</title>
+<title>Node1288</title>
 <g id="a_node12"><a xlink:href="classarmnn_1_1_optimize_for_exclusive_connection_impl.html" target="_top" xlink:title="Wrapper Optimization class that calls Wrapped::Run for every connection BaseType &#45;&gt; ChildType.">
 <polygon fill="white" stroke="black" points="116,-285 116,-326 293,-326 293,-285 116,-285"/>
 <text text-anchor="start" x="124" y="-314" font-family="Helvetica,sans-Serif" font-size="10.00">OptimizeForExclusiveConnection</text>
@@ -200,21 +200,21 @@
 </a>
 </g>
 </g>
-<!-- Node1285&#45;&gt;Node1287 -->
+<!-- Node1286&#45;&gt;Node1288 -->
 <g id="edge11" class="edge">
-<title>Node1285&#45;&gt;Node1287</title>
+<title>Node1286&#45;&gt;Node1288</title>
 <path fill="none" stroke="midnightblue" d="M59.09,-234.25C73.59,-246.97 94.92,-264.14 116,-275.5 122.36,-278.93 129.19,-282.08 136.13,-284.94"/>
 <polygon fill="midnightblue" stroke="midnightblue" points="61.18,-231.43 51.39,-227.36 56.51,-236.64 61.18,-231.43"/>
 </g>
-<!-- Node1286&#45;&gt;Node3 -->
+<!-- Node1287&#45;&gt;Node3 -->
 <g id="edge10" class="edge">
-<title>Node1286&#45;&gt;Node3</title>
+<title>Node1287&#45;&gt;Node3</title>
 <path fill="none" stroke="midnightblue" d="M289.04,-219.27C290.42,-218.07 291.74,-216.81 293,-215.5 331.85,-175.02 290.12,-134.96 329,-94.5 332.13,-91.25 335.57,-88.29 339.24,-85.62"/>
 <polygon fill="midnightblue" stroke="midnightblue" points="286.55,-216.77 280.66,-225.57 290.76,-222.36 286.55,-216.77"/>
 </g>
-<!-- Node1287&#45;&gt;Node1 -->
+<!-- Node1288&#45;&gt;Node1 -->
 <g id="edge12" class="edge">
-<title>Node1287&#45;&gt;Node1</title>
+<title>Node1288&#45;&gt;Node1</title>
 <path fill="none" stroke="midnightblue" d="M289.6,-278.7C290.77,-277.67 291.91,-276.61 293,-275.5 329.12,-238.87 292.86,-202.11 329,-165.5 332.17,-162.29 335.65,-159.37 339.35,-156.72"/>
 <polygon fill="midnightblue" stroke="midnightblue" points="287.23,-276.11 281.36,-284.93 291.45,-281.69 287.23,-276.11"/>
 </g>

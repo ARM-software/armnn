@@ -9,9 +9,9 @@
 <g id="graph0" class="graph" transform="scale(1 1) rotate(0) translate(4 24)">
 <title>Graphical Class Hierarchy</title>
 <polygon fill="white" stroke="transparent" points="-4,4 -4,-24 297,-24 297,4 -4,4"/>
-<!-- Node1288 -->
+<!-- Node1289 -->
 <g id="node1" class="node">
-<title>Node1288</title>
+<title>Node1289</title>
 <g id="a_node1"><a xlink:title=" ">
 <polygon fill="white" stroke="#bfbfbf" points="0,-0.5 0,-19.5 134,-19.5 134,-0.5 0,-0.5"/>
 <text text-anchor="middle" x="67" y="-7.5" font-family="Helvetica,sans-Serif" font-size="10.00">DelegatePluginInterface</text>
@@ -27,9 +27,9 @@
 </a>
 </g>
 </g>
-<!-- Node1288&#45;&gt;Node0 -->
+<!-- Node1289&#45;&gt;Node0 -->
 <g id="edge1" class="edge">
-<title>Node1288&#45;&gt;Node0</title>
+<title>Node1289&#45;&gt;Node0</title>
 <path fill="none" stroke="midnightblue" d="M144.19,-10C152.83,-10 161.56,-10 169.96,-10"/>
 <polygon fill="midnightblue" stroke="midnightblue" points="144.1,-6.5 134.09,-10 144.09,-13.5 144.1,-6.5"/>
 </g>

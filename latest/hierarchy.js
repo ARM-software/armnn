@@ -1590,6 +1590,7 @@ var hierarchy =
     [ "ISerializer::SerializerImpl", "classarmnn_serializer_1_1_i_serializer_1_1_serializer_impl.html", null ],
     [ "SimpleLogger< Level >", "classarmnn_1_1_simple_logger.html", null ],
     [ "sin< T >", "structarmnn_1_1sin.html", null ],
+    [ "Sme2CmeInfo", "structarmnn_1_1_sme2_cme_info.html", null ],
     [ "sqrt< T >", "structarmnn_1_1sqrt.html", null ],
     [ "squaredDifference< T >", "structarmnn_1_1squared_difference.html", null ],
     [ "SquashEqualSiblingsImpl< Comparable >", "classarmnn_1_1optimizations_1_1_squash_equal_siblings_impl.html", null ],

@@ -1,0 +1,8 @@
+<map id="FakeQuantizationQueueDescriptor" name="FakeQuantizationQueueDescriptor">
+<area shape="rect" id="node1" title=" " alt="" coords="177,304,420,331"/>
+<area shape="rect" id="node2" href="$structarmnn_1_1_queue_descriptor_with_parameters.html" title=" " alt="" coords="75,185,309,227"/>
+<area shape="rect" id="node3" href="$structarmnn_1_1_queue_descriptor.html" title=" " alt="" coords="5,5,136,32"/>
+<area shape="rect" id="node4" href="$structarmnn_1_1_queue_descriptor_with_parameters.html" title=" " alt="" coords="92,81,327,123"/>
+<area shape="rect" id="node5" href="$classarmnn_1_1_const_tensor_handle.html" title=" " alt="" coords="343,193,489,219"/>
+<area shape="rect" id="node6" href="$classarmnn_1_1_i_tensor_handle.html" title=" " alt="" coords="368,89,483,115"/>
+</map>

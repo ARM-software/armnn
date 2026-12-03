@@ -10,7 +10,7 @@ CMD=$( basename "$0" )
 #DEFAULT_CLFRAMEWORKREVISION="branches/arm_compute_24_08" # Release 24.08
 #
 # For pinning to a revision use this:
-DEFAULT_CLFRAMEWORKREVISION="5d8a0f2f040dcddc23d81fda6ad1aa73a9d3a458" # perf: Lower Android worker capacity threshold to one third
+DEFAULT_CLFRAMEWORKREVISION="fdd4fee36056e76a31179128f4ccf168194d8a73" # Update release version and SONAME for v53.3.3
 usage() {
   echo -e "get_compute_library.sh: Clones the Arm Compute Library (ACL) repo from the ML Platform server and checks out
   the pinned version of ACL based on the SHA string defined at the top of this script (DEFAULT_CLFRAMEWORKREVISION).
